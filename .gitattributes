@@ -1,0 +1,6 @@
+# Keep GitHub's language bar about this project, not the vendored NASA code
+vendor/** linguist-vendored
+outputs/** linguist-generated
+*.mdl linguist-vendored
+* text=auto eol=lf
+*.bat text eol=crlf

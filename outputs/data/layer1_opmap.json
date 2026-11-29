@@ -1,0 +1,3058 @@
+{
+ "checks": [
+  {
+   "limit": 1e-08,
+   "name": "SLS_00 steady residual (max|r|, |dN/dt|/N)",
+   "pass": true,
+   "value": 7.526402473034738e-14
+  },
+  {
+   "limit": 1e-06,
+   "name": "SLS_00 reference Jacobian self-consistent (two step sizes, rel)",
+   "pass": true,
+   "value": 3.4818979603467638e-09
+  },
+  {
+   "limit": 1e-08,
+   "name": "SLS_00 own 2x2 eigenvalues vs numpy (rel)",
+   "pass": true,
+   "value": 1.4626536946135025e-16
+  },
+  {
+   "limit": 0.0,
+   "name": "SLS_00 diagonal of A negative and stable (max of a11, a22, Re lam)",
+   "pass": true,
+   "value": -1.2437974577100406
+  },
+  {
+   "limit": 1e-08,
+   "name": "SLS_01 steady residual (max|r|, |dN/dt|/N)",
+   "pass": true,
+   "value": 9.20694239627166e-14
+  },
+  {
+   "limit": 1e-06,
+   "name": "SLS_01 reference Jacobian self-consistent (two step sizes, rel)",
+   "pass": true,
+   "value": 3.7508679867317734e-08
+  },
+  {
+   "limit": 1e-08,
+   "name": "SLS_01 own 2x2 eigenvalues vs numpy (rel)",
+   "pass": true,
+   "value": 6.630717568621878e-17
+  },
+  {
+   "limit": 0.0,
+   "name": "SLS_01 diagonal of A negative and stable (max of a11, a22, Re lam)",
+   "pass": true,
+   "value": -1.343798690311681
+  },
+  {
+   "limit": 1e-08,
+   "name": "SLS_02 steady residual (max|r|, |dN/dt|/N)",
+   "pass": true,
+   "value": 7.278570012500626e-14
+  },
+  {
+   "limit": 1e-06,
+   "name": "SLS_02 reference Jacobian self-consistent (two step sizes, rel)",
+   "pass": true,
+   "value": 3.994455675719497e-09
+  },
+  {
+   "limit": 1e-08,
+   "name": "SLS_02 own 2x2 eigenvalues vs numpy (rel)",
+   "pass": true,
+   "value": 1.336037121582421e-16
+  },
+  {
+   "limit": 0.0,
+   "name": "SLS_02 diagonal of A negative and stable (max of a11, a22, Re lam)",
+   "pass": true,
+   "value": -1.4172331800411053
+  },
+  {
+   "limit": 1e-08,
+   "name": "SLS_03 steady residual (max|r|, |dN/dt|/N)",
+   "pass": true,
+   "value": 4.3400672756906664e-14
+  },
+  {
+   "limit": 1e-06,
+   "name": "SLS_03 reference Jacobian self-consistent (two step sizes, rel)",
+   "pass": true,
+   "value": 8.846626041602104e-09
+  },
+  {
+   "limit": 1e-08,
+   "name": "SLS_03 own 2x2 eigenvalues vs numpy (rel)",
+   "pass": true,
+   "value": 1.2563389077258623e-16
+  },
+  {
+   "limit": 0.0,
+   "name": "SLS_03 diagonal of A negative and stable (max of a11, a22, Re lam)",
+   "pass": true,
+   "value": -1.491541721178426
+  },
+  {
+   "limit": 1e-08,
+   "name": "SLS_04 steady residual (max|r|, |dN/dt|/N)",
+   "pass": true,
+   "value": 4.499001131210345e-14
+  },
+  {
+   "limit": 1e-06,
+   "name": "SLS_04 reference Jacobian self-consistent (two step sizes, rel)",
+   "pass": true,
+   "value": 1.7942734149808704e-08
+  },
+  {
+   "limit": 1e-08,
+   "name": "SLS_04 own 2x2 eigenvalues vs numpy (rel)",
+   "pass": true,
+   "value": 0.0
+  },
+  {
+   "limit": 0.0,
+   "name": "SLS_04 diagonal of A negative and stable (max of a11, a22, Re lam)",
+   "pass": true,
+   "value": -1.6358541699152938
+  },
+  {
+   "limit": 1e-08,
+   "name": "SLS_05 steady residual (max|r|, |dN/dt|/N)",
+   "pass": true,
+   "value": 4.38421489319064e-14
+  },
+  {
+   "limit": 1e-06,
+   "name": "SLS_05 reference Jacobian self-consistent (two step sizes, rel)",
+   "pass": true,
+   "value": 6.448676563833961e-09
+  },
+  {
+   "limit": 1e-08,
+   "name": "SLS_05 own 2x2 eigenvalues vs numpy (rel)",
+   "pass": true,
+   "value": 0.0
+  },
+  {
+   "limit": 0.0,
+   "name": "SLS_05 diagonal of A negative and stable (max of a11, a22, Re lam)",
+   "pass": true,
+   "value": -1.8361622596656062
+  },
+  {
+   "limit": 1e-08,
+   "name": "SLS_06 steady residual (max|r|, |dN/dt|/N)",
+   "pass": true,
+   "value": 5.762142867741067e-14
+  },
+  {
+   "limit": 1e-06,
+   "name": "SLS_06 reference Jacobian self-consistent (two step sizes, rel)",
+   "pass": true,
+   "value": 7.519463831314203e-09
+  },
+  {
+   "limit": 1e-08,
+   "name": "SLS_06 own 2x2 eigenvalues vs numpy (rel)",
+   "pass": true,
+   "value": 0.0
+  },
+  {
+   "limit": 0.0,
+   "name": "SLS_06 diagonal of A negative and stable (max of a11, a22, Re lam)",
+   "pass": true,
+   "value": -2.025530150461597
+  },
+  {
+   "limit": 1e-08,
+   "name": "SLS_07 steady residual (max|r|, |dN/dt|/N)",
+   "pass": true,
+   "value": 6.645365497156158e-14
+  },
+  {
+   "limit": 1e-06,
+   "name": "SLS_07 reference Jacobian self-consistent (two step sizes, rel)",
+   "pass": true,
+   "value": 8.049136759419861e-09
+  },
+  {
+   "limit": 1e-08,
+   "name": "SLS_07 own 2x2 eigenvalues vs numpy (rel)",
+   "pass": true,
+   "value": 0.0
+  },
+  {
+   "limit": 0.0,
+   "name": "SLS_07 diagonal of A negative and stable (max of a11, a22, Re lam)",
+   "pass": true,
+   "value": -2.253135633171571
+  },
+  {
+   "limit": 1e-08,
+   "name": "SLS_08 steady residual (max|r|, |dN/dt|/N)",
+   "pass": true,
+   "value": 4.144850104587919e-14
+  },
+  {
+   "limit": 1e-06,
+   "name": "SLS_08 reference Jacobian self-consistent (two step sizes, rel)",
+   "pass": true,
+   "value": 1.981561818099853e-08
+  },
+  {
+   "limit": 1e-08,
+   "name": "SLS_08 own 2x2 eigenvalues vs numpy (rel)",
+   "pass": true,
+   "value": 8.303089359424883e-17
+  },
+  {
+   "limit": 0.0,
+   "name": "SLS_08 diagonal of A negative and stable (max of a11, a22, Re lam)",
+   "pass": true,
+   "value": -2.511773169394193
+  },
+  {
+   "limit": 1e-08,
+   "name": "SLS_09 steady residual (max|r|, |dN/dt|/N)",
+   "pass": true,
+   "value": 3.191469158177171e-14
+  },
+  {
+   "limit": 1e-06,
+   "name": "SLS_09 reference Jacobian self-consistent (two step sizes, rel)",
+   "pass": true,
+   "value": 4.721048985645592e-09
+  },
+  {
+   "limit": 1e-08,
+   "name": "SLS_09 own 2x2 eigenvalues vs numpy (rel)",
+   "pass": true,
+   "value": 0.0
+  },
+  {
+   "limit": 0.0,
+   "name": "SLS_09 diagonal of A negative and stable (max of a11, a22, Re lam)",
+   "pass": true,
+   "value": -2.7942401025864325
+  },
+  {
+   "limit": 1e-08,
+   "name": "CRUISE_00 steady residual (max|r|, |dN/dt|/N)",
+   "pass": true,
+   "value": 8.543275312914288e-14
+  },
+  {
+   "limit": 1e-06,
+   "name": "CRUISE_00 reference Jacobian self-consistent (two step sizes, rel)",
+   "pass": true,
+   "value": 2.3236334000852632e-08
+  },
+  {
+   "limit": 1e-08,
+   "name": "CRUISE_00 own 2x2 eigenvalues vs numpy (rel)",
+   "pass": true,
+   "value": 4.6562759468651164e-17
+  },
+  {
+   "limit": 0.0,
+   "name": "CRUISE_00 diagonal of A negative and stable (max of a11, a22, Re lam)",
+   "pass": true,
+   "value": -0.33387238505560624
+  },
+  {
+   "limit": 1e-08,
+   "name": "CRUISE_01 steady residual (max|r|, |dN/dt|/N)",
+   "pass": true,
+   "value": 7.184231534292246e-14
+  },
+  {
+   "limit": 1e-06,
+   "name": "CRUISE_01 reference Jacobian self-consistent (two step sizes, rel)",
+   "pass": true,
+   "value": 2.7975696635343483e-08
+  },
+  {
+   "limit": 1e-08,
+   "name": "CRUISE_01 own 2x2 eigenvalues vs numpy (rel)",
+   "pass": true,
+   "value": 1.4345892745896194e-16
+  },
+  {
+   "limit": 0.0,
+   "name": "CRUISE_01 diagonal of A negative and stable (max of a11, a22, Re lam)",
+   "pass": true,
+   "value": -0.5570293325170089
+  },
+  {
+   "limit": 1e-08,
+   "name": "CRUISE_02 steady residual (max|r|, |dN/dt|/N)",
+   "pass": true,
+   "value": 4.7158790923780134e-14
+  },
+  {
+   "limit": 1e-06,
+   "name": "CRUISE_02 reference Jacobian self-consistent (two step sizes, rel)",
+   "pass": true,
+   "value": 2.1788475683275193e-09
+  },
+  {
+   "limit": 1e-08,
+   "name": "CRUISE_02 own 2x2 eigenvalues vs numpy (rel)",
+   "pass": true,
+   "value": 1.2630333704655983e-16
+  },
+  {
+   "limit": 0.0,
+   "name": "CRUISE_02 diagonal of A negative and stable (max of a11, a22, Re lam)",
+   "pass": true,
+   "value": -0.6702757882246219
+  },
+  {
+   "limit": 1e-08,
+   "name": "CRUISE_03 steady residual (max|r|, |dN/dt|/N)",
+   "pass": true,
+   "value": 3.2513887155077113e-15
+  },
+  {
+   "limit": 1e-06,
+   "name": "CRUISE_03 reference Jacobian self-consistent (two step sizes, rel)",
+   "pass": true,
+   "value": 7.74853497383365e-09
+  },
+  {
+   "limit": 1e-08,
+   "name": "CRUISE_03 own 2x2 eigenvalues vs numpy (rel)",
+   "pass": true,
+   "value": 1.0152871688755434e-16
+  },
+  {
+   "limit": 0.0,
+   "name": "CRUISE_03 diagonal of A negative and stable (max of a11, a22, Re lam)",
+   "pass": true,
+   "value": -0.8183717623404028
+  },
+  {
+   "limit": 1e-08,
+   "name": "CRUISE_04 steady residual (max|r|, |dN/dt|/N)",
+   "pass": true,
+   "value": 1.0105139010738822e-14
+  },
+  {
+   "limit": 1e-06,
+   "name": "CRUISE_04 reference Jacobian self-consistent (two step sizes, rel)",
+   "pass": true,
+   "value": 8.106146533961987e-09
+  },
+  {
+   "limit": 1e-08,
+   "name": "CRUISE_04 own 2x2 eigenvalues vs numpy (rel)",
+   "pass": true,
+   "value": 7.891713625015279e-17
+  },
+  {
+   "limit": 0.0,
+   "name": "CRUISE_04 diagonal of A negative and stable (max of a11, a22, Re lam)",
+   "pass": true,
+   "value": -1.0023810016037444
+  },
+  {
+   "limit": 1e-08,
+   "name": "CRUISE_05 steady residual (max|r|, |dN/dt|/N)",
+   "pass": true,
+   "value": 1.1125948698698855e-14
+  },
+  {
+   "limit": 1e-06,
+   "name": "CRUISE_05 reference Jacobian self-consistent (two step sizes, rel)",
+   "pass": true,
+   "value": 5.572955298582458e-09
+  },
+  {
+   "limit": 1e-08,
+   "name": "CRUISE_05 own 2x2 eigenvalues vs numpy (rel)",
+   "pass": true,
+   "value": 1.3970283706372276e-16
+  },
+  {
+   "limit": 0.0,
+   "name": "CRUISE_05 diagonal of A negative and stable (max of a11, a22, Re lam)",
+   "pass": true,
+   "value": -1.1918172036719228
+  },
+  {
+   "limit": 1e-08,
+   "name": "CRUISE_06 steady residual (max|r|, |dN/dt|/N)",
+   "pass": true,
+   "value": 9.718154137593357e-15
+  },
+  {
+   "limit": 1e-06,
+   "name": "CRUISE_06 reference Jacobian self-consistent (two step sizes, rel)",
+   "pass": true,
+   "value": 6.699325831844378e-09
+  },
+  {
+   "limit": 1e-08,
+   "name": "CRUISE_06 own 2x2 eigenvalues vs numpy (rel)",
+   "pass": true,
+   "value": 0.0
+  },
+  {
+   "limit": 0.0,
+   "name": "CRUISE_06 diagonal of A negative and stable (max of a11, a22, Re lam)",
+   "pass": true,
+   "value": -1.442118557160494
+  },
+  {
+   "limit": 1e-08,
+   "name": "CRUISE_07 steady residual (max|r|, |dN/dt|/N)",
+   "pass": true,
+   "value": 5.670748462461659e-15
+  },
+  {
+   "limit": 1e-06,
+   "name": "CRUISE_07 reference Jacobian self-consistent (two step sizes, rel)",
+   "pass": true,
+   "value": 2.106180421263695e-08
+  },
+  {
+   "limit": 1e-08,
+   "name": "CRUISE_07 own 2x2 eigenvalues vs numpy (rel)",
+   "pass": true,
+   "value": 1.9739192638769596e-17
+  },
+  {
+   "limit": 0.0,
+   "name": "CRUISE_07 diagonal of A negative and stable (max of a11, a22, Re lam)",
+   "pass": true,
+   "value": -1.0967985506148903
+  },
+  {
+   "limit": 1e-08,
+   "name": "ANCHOR_CRUISE steady residual (max|r|, |dN/dt|/N)",
+   "pass": true,
+   "value": 1.2757901940221261e-14
+  },
+  {
+   "limit": 1e-06,
+   "name": "ANCHOR_CRUISE reference Jacobian self-consistent (two step sizes, rel)",
+   "pass": true,
+   "value": 2.620203700934592e-08
+  },
+  {
+   "limit": 1e-08,
+   "name": "ANCHOR_CRUISE own 2x2 eigenvalues vs numpy (rel)",
+   "pass": true,
+   "value": 1.5861509709301968e-16
+  },
+  {
+   "limit": 0.0,
+   "name": "ANCHOR_CRUISE diagonal of A negative and stable (max of a11, a22, Re lam)",
+   "pass": true,
+   "value": -1.1047796204232778
+  },
+  {
+   "limit": 1e-08,
+   "name": "ANCHOR_TAKEOFF steady residual (max|r|, |dN/dt|/N)",
+   "pass": true,
+   "value": 1.0470248817549883e-14
+  },
+  {
+   "limit": 1e-06,
+   "name": "ANCHOR_TAKEOFF reference Jacobian self-consistent (two step sizes, rel)",
+   "pass": true,
+   "value": 4.128851338330391e-09
+  },
+  {
+   "limit": 1e-08,
+   "name": "ANCHOR_TAKEOFF own 2x2 eigenvalues vs numpy (rel)",
+   "pass": true,
+   "value": 7.806102539170306e-17
+  },
+  {
+   "limit": 0.0,
+   "name": "ANCHOR_TAKEOFF diagonal of A negative and stable (max of a11, a22, Re lam)",
+   "pass": true,
+   "value": -2.732745706565255
+  },
+  {
+   "limit": 8,
+   "name": "number of SLS power settings (ground idle .. max)",
+   "pass": true,
+   "value": 10
+  }
+ ],
+ "complex_pair_points": [
+  "CRUISE_07"
+ ],
+ "fast": false,
+ "flip_margin": [
+  {
+   "a12_n": 5.842846926088881,
+   "a12_n_at_disc0": -4.883672613825196,
+   "id": "SLS_00",
+   "rel_change_needed": 1.8358378502129022
+  },
+  {
+   "a12_n": 6.8747325866498485,
+   "a12_n_at_disc0": -0.6153486688880858,
+   "id": "SLS_01",
+   "rel_change_needed": 1.0895087425048418
+  },
+  {
+   "a12_n": 6.376746988309431,
+   "a12_n_at_disc0": -0.2933198063844496,
+   "id": "SLS_02",
+   "rel_change_needed": 1.0459983447551229
+  },
+  {
+   "a12_n": 6.402233253542766,
+   "a12_n_at_disc0": -0.0028554386925845826,
+   "id": "SLS_03",
+   "rel_change_needed": 1.000446006663535
+  },
+  {
+   "a12_n": 6.505749067293241,
+   "a12_n_at_disc0": -0.07214949674078557,
+   "id": "SLS_04",
+   "rel_change_needed": 1.011090113681683
+  },
+  {
+   "a12_n": 6.707005538481054,
+   "a12_n_at_disc0": -0.2578705716587377,
+   "id": "SLS_05",
+   "rel_change_needed": 1.0384479437476561
+  },
+  {
+   "a12_n": 6.832219077753278,
+   "a12_n_at_disc0": -0.6798523110875803,
+   "id": "SLS_06",
+   "rel_change_needed": 1.099506807868805
+  },
+  {
+   "a12_n": 6.566083589789393,
+   "a12_n_at_disc0": -1.0525572817444802,
+   "id": "SLS_07",
+   "rel_change_needed": 1.1603021447033148
+  },
+  {
+   "a12_n": 5.859425927837257,
+   "a12_n_at_disc0": -1.3198809167266077,
+   "id": "SLS_08",
+   "rel_change_needed": 1.2252577185857152
+  },
+  {
+   "a12_n": 6.076265528826437,
+   "a12_n_at_disc0": -1.8386131226821136,
+   "id": "SLS_09",
+   "rel_change_needed": 1.3025893312198984
+  },
+  {
+   "a12_n": 1.6968322574725092,
+   "a12_n_at_disc0": -5.810923223169804,
+   "id": "CRUISE_00",
+   "rel_change_needed": 4.424571402140466
+  },
+  {
+   "a12_n": 2.6539508161256777,
+   "a12_n_at_disc0": -0.30993176717122467,
+   "id": "CRUISE_01",
+   "rel_change_needed": 1.1167812776665065
+  },
+  {
+   "a12_n": 2.6604771209824882,
+   "a12_n_at_disc0": -0.11527516142056604,
+   "id": "CRUISE_02",
+   "rel_change_needed": 1.0433287550234585
+  },
+  {
+   "a12_n": 2.9657600164382565,
+   "a12_n_at_disc0": -0.011239602093673348,
+   "id": "CRUISE_03",
+   "rel_change_needed": 1.0037897881255988
+  },
+  {
+   "a12_n": 3.1962578956608723,
+   "a12_n_at_disc0": -0.07870621505910577,
+   "id": "CRUISE_04",
+   "rel_change_needed": 1.0246244882698465
+  },
+  {
+   "a12_n": 2.9184348267501576,
+   "a12_n_at_disc0": -0.37193355616799356,
+   "id": "CRUISE_05",
+   "rel_change_needed": 1.127442817211088
+  },
+  {
+   "a12_n": 1.9714567371343146,
+   "a12_n_at_disc0": -0.25265380281116806,
+   "id": "CRUISE_06",
+   "rel_change_needed": 1.1281558951064898
+  },
+  {
+   "a12_n": 0.5832577527509581,
+   "a12_n_at_disc0": 0.4506676576073647,
+   "id": "CRUISE_07",
+   "rel_change_needed": 0.22732675994142731
+  }
+ ],
+ "held_constant": [
+  "VAFN",
+  "VBV",
+  "ambient",
+  "theta"
+ ],
+ "idle_branch_note": "At low power the AGTF30 model (faithful port too, checked) has more than one steady state for the same corrected fan speed, VAFN and VBV. The study uses the branch reached by continuation from max power along NASA's VAFN/VBV schedules (what a decelerating engine follows); 'other' is the steady state found from NASA's default initial guess. Each operating point is reproducible from its tabulated z0 (warm start). The flow-matching equations themselves can also have more than one root at a fixed (x, u): from NASA's default start the inner solver can converge to a spurious root (e.g. LPT pressure ratio ~150 at SLS idle) that is not the engine's state; all F evaluations of the study therefore start from the operating point's own z0.",
+ "idle_branches": {
+  "CRUISE_00": {
+   "other_found": false,
+   "study_branch": {
+    "T4": 1987.2661872331148,
+    "Wf": 0.10394419014700418,
+    "x0": [
+     2905.388236189896,
+     15785.133296329004
+    ],
+    "z0": [
+     392.4578815171826,
+     4.273300923762065,
+     1.7405592961638503,
+     1.751615468953203,
+     32.56280418207949,
+     1.87272718661915,
+     3.254722170706748
+    ]
+   }
+  },
+  "SLS_00": {
+   "other": {
+    "A": [
+     [
+      -2.4361383712013276,
+      3.1124287244973377
+     ],
+     [
+      0.23899070089450578,
+      -0.8281820174397687
+     ]
+    ],
+    "T4": 1722.5620866159118,
+    "Wf": 0.153968097306244,
+    "kappaV": 15.828357837885731,
+    "lam": [
+     [
+      -0.453083253975961,
+      0.0
+     ],
+     [
+      -2.8112371346651353,
+      0.0
+     ]
+    ],
+    "resnorm": 4.611373316603579e-13,
+    "stable": true,
+    "tau_fast": 0.35571527839792727,
+    "tau_slow": 2.2070998899753125,
+    "x0": [
+     2763.9178185736664,
+     16542.407912401348
+    ],
+    "z0": [
+     765.1120335829589,
+     4.287757708653518,
+     2.113308502337149,
+     1.4127904457660572,
+     30.93330284575587,
+     1.6326233054771024,
+     2.979891400400166
+    ]
+   },
+   "other_found": true,
+   "study_branch": {
+    "T4": 1937.0557729182042,
+    "Wf": 0.23287891725154491,
+    "x0": [
+     2763.9178185736664,
+     17229.978126955848
+    ],
+    "z0": [
+     768.889230239757,
+     4.28127263962682,
+     2.0025520818085893,
+     1.4222104236971582,
+     27.258702292514748,
+     2.000674176121415,
+     2.0972598108925147
+    ]
+   }
+  }
+ },
+ "kappa_form_note": "kappaV = normalized states (fraction of operating speed), A_n = D^-1 A D, D = diag(x0); kappaV_raw = rpm states. Eigenvalues are the same in both forms.",
+ "points": [
+  {
+   "A": [
+    [
+     -2.74470211803099,
+     0.937270413881171
+    ],
+    [
+     0.46677354591927217,
+     -1.5352836834100696
+    ]
+   ],
+   "A_n": [
+    [
+     -2.7447021180309896,
+     5.842846926088881
+    ],
+    [
+     0.07487668941301354,
+     -1.5352836834100696
+    ]
+   ],
+   "B": [
+    4492.974381714704,
+    9243.752862632473
+   ],
+   "BPR": 27.258702292514748,
+   "B_n": [
+    0.3785637193050146,
+    0.12493777659664672
+   ],
+   "F0_rel": 1.0629925956278647e-14,
+   "Fnet": 4241.840491622553,
+   "N_fan": 891.5863930882795,
+   "Nc_fan": 891.58638066,
+   "Ps3": 133.5283254186285,
+   "SM_fan": 2.0844932861594336,
+   "SM_hpc": 32.93640601599716,
+   "SM_lpc": 42.53119390355052,
+   "T4": 1937.0557729182042,
+   "TSFC": 0.19764159066360315,
+   "VAFN": 8000.0,
+   "VBV": 0.5787026489639999,
+   "V_n": [
+    [
+     0.9685545432105741,
+     0.9987579263874274
+    ],
+    [
+     0.24880131998475455,
+     -0.049825741121295
+    ]
+   ],
+   "V_raw": [
+    [
+     0.5296758277708465,
+     0.9548882747374822
+    ],
+    [
+     0.8482001635671078,
+     -0.296965288828299
+    ]
+   ],
+   "W_in": 768.889230239757,
+   "Wf": 0.23287891725154491,
+   "complex_pair": false,
+   "det": 3.7764033430615,
+   "diag_dominant": true,
+   "disc": 3.21266508829107,
+   "disc_n": 3.212665088291069,
+   "env": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "group": "SLS",
+   "gs_rho": 0.1038214980545335,
+   "id": "SLS_00",
+   "kappaV": 6.587857317121578,
+   "kappaV_raw": 1.296375208842515,
+   "label": "SLS idle (Nc_fan 892 rpm)",
+   "lam": [
+    [
+     -1.2437974577100406,
+     0.0
+    ],
+    [
+     -3.036188343731019,
+     0.0
+    ]
+   ],
+   "own_vs_numpy_eig": 1.4626536946135025e-16,
+   "power": 0.14849061266547053,
+   "ref_method": "central difference + Richardson (2 levels), relative step 1e-05 and 5e-06",
+   "ref_rel_diff_A": 3.4818979603467638e-09,
+   "ref_rel_diff_B": 1.7026007101562558e-09,
+   "stable": true,
+   "steady_resnorm": 7.526402473034738e-14,
+   "tau_fast": 0.3293603317016725,
+   "tau_slow": 0.8039894227160611,
+   "tr": -4.279985801441059,
+   "x0": [
+    2763.9178185736664,
+    17229.978126955848
+   ],
+   "z0": [
+    768.889230239757,
+    4.28127263962682,
+    2.0025520818085893,
+    1.4222104236971582,
+    27.258702292514748,
+    2.000674176121415,
+    2.0972598108925147
+   ]
+  },
+  {
+   "A": [
+    [
+     -2.633596078564152,
+     1.204986238228991
+    ],
+    [
+     0.7654639423746528,
+     -2.058929240910545
+    ]
+   ],
+   "A_n": [
+    [
+     -2.6335960785641515,
+     6.8747325866498485
+    ],
+    [
+     0.13416863925924008,
+     -2.058929240910545
+    ]
+   ],
+   "B": [
+    4395.909106198961,
+    8757.284470101193
+   ],
+   "BPR": 31.56282656395685,
+   "B_n": [
+    0.4391192856670703,
+    0.15333084962087468
+   ],
+   "F0_rel": 7.033361892127594e-15,
+   "Fnet": 6677.973498224979,
+   "N_fan": 1004.9197280014242,
+   "Nc_fan": 1004.9197139933334,
+   "Ps3": 166.01066623634478,
+   "SM_fan": 3.85838990873925,
+   "SM_hpc": 31.30517926871759,
+   "SM_lpc": 39.35905265830662,
+   "T4": 2088.519561944812,
+   "TSFC": 0.16775855738855364,
+   "VAFN": 7998.474888662066,
+   "VBV": 0.36360437180866656,
+   "V_n": [
+    [
+     0.9828518521001086,
+     0.9946331204135788
+    ],
+    [
+     0.1843969544851171,
+     -0.10346475620397201
+    ]
+   ],
+   "V_raw": [
+    [
+     0.6826740434471245,
+     0.8599581213813313
+    ],
+    [
+     0.7307230326214945,
+     -0.5103646044449903
+    ]
+   ],
+   "W_in": 964.332600399659,
+   "Wf": 0.311190888983671,
+   "complex_pair": false,
+   "det": 4.500014458481111,
+   "diag_dominant": true,
+   "disc": 4.019736039986661,
+   "disc_n": 4.01973603998666,
+   "env": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "group": "SLS",
+   "gs_rho": 0.17010466987811826,
+   "id": "SLS_01",
+   "kappaV": 6.86956583346894,
+   "kappaV_raw": 1.2429679571014993,
+   "label": "SLS part power 1 (Nc_fan 1005 rpm)",
+   "lam": [
+    [
+     -1.343798690311681,
+     0.0
+    ],
+    [
+     -3.348726629163016,
+     0.0
+    ]
+   ],
+   "own_vs_numpy_eig": 6.630717568621878e-17,
+   "power": 0.2337703122202735,
+   "ref_method": "central difference + Richardson (2 levels), relative step 1e-05 and 5e-06",
+   "ref_rel_diff_A": 4.2858662220382e-09,
+   "ref_rel_diff_B": 3.7508679867317734e-08,
+   "stable": true,
+   "steady_resnorm": 9.20694239627166e-14,
+   "tau_fast": 0.2986209717124449,
+   "tau_slow": 0.7441590821673295,
+   "tr": -4.692525319474697,
+   "x0": [
+    3115.251156804415,
+    17773.247497629956
+   ],
+   "z0": [
+    964.332600399659,
+    4.267136973721299,
+    1.9730887082703596,
+    1.6581931616477035,
+    31.56282656395685,
+    1.8525614339223646,
+    2.5979042780755406
+   ]
+  },
+  {
+   "A": [
+    [
+     -2.57050125168884,
+     1.2104701797341466
+    ],
+    [
+     0.7178233759678991,
+     -2.1706606027597335
+    ]
+   ],
+   "A_n": [
+    [
+     -2.57050125168884,
+     6.376746988309431
+    ],
+    [
+     0.13626129318259086,
+     -2.1706606027597335
+    ]
+   ],
+   "B": [
+    4215.512203940566,
+    8431.048575291326
+   ],
+   "BPR": 33.214229609035904,
+   "B_n": [
+    0.47805789583535235,
+    0.18149582754941032
+   ],
+   "F0_rel": 3.0166217500195963e-15,
+   "Fnet": 8872.689914298982,
+   "N_fan": 1118.253062914569,
+   "Nc_fan": 1118.2530473266668,
+   "Ps3": 198.44457699331036,
+   "SM_fan": 5.043704381828244,
+   "SM_hpc": 30.302478462630887,
+   "SM_lpc": 36.64952899400181,
+   "T4": 2217.8106773455943,
+   "TSFC": 0.15950677406192199,
+   "VAFN": 7896.900463059667,
+   "VBV": 0.2235722574059999,
+   "V_n": [
+    [
+     0.984036255747021,
+     0.9930922555312385
+    ],
+    [
+     0.17796810774794303,
+     -0.11733614960393707
+    ]
+   ],
+   "V_raw": [
+    [
+     0.7240066883586934,
+     0.8489792095843596
+    ],
+    [
+     0.6897929509728827,
+     -0.5284262500042143
+    ]
+   ],
+   "W_in": 1103.8961680011823,
+   "Wf": 0.39312615152266156,
+   "complex_pair": false,
+   "det": 4.710782005460312,
+   "diag_dominant": true,
+   "disc": 3.635487708236988,
+   "disc_n": 3.635487708236988,
+   "env": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "group": "SLS",
+   "gs_rho": 0.15572629403040938,
+   "id": "SLS_02",
+   "kappaV": 6.695225219602382,
+   "kappaV_raw": 1.2912174563341374,
+   "label": "SLS part power 2 (Nc_fan 1118 rpm)",
+   "lam": [
+    [
+     -1.4172331800411053,
+     0.0
+    ],
+    [
+     -3.3239286744074685,
+     0.0
+    ]
+   ],
+   "own_vs_numpy_eig": 1.336037121582421e-16,
+   "power": 0.31059894023997914,
+   "ref_method": "central difference + Richardson (2 levels), relative step 1e-05 and 5e-06",
+   "ref_rel_diff_A": 3.994455675719497e-09,
+   "ref_rel_diff_B": 1.6783069770030855e-09,
+   "stable": true,
+   "steady_resnorm": 7.278570012500626e-14,
+   "tau_fast": 0.30084881414558706,
+   "tau_slow": 0.7056001892158608,
+   "tr": -4.741161854448574,
+   "x0": [
+    3466.5844950351643,
+    18261.93871483117
+   ],
+   "z0": [
+    1103.8961680011823,
+    4.255721015022574,
+    1.9803034886842532,
+    1.7540793742670207,
+    33.214229609035904,
+    1.7507809530651597,
+    3.090029608392246
+   ]
+  },
+  {
+   "A": [
+    [
+     -2.5347357408876037,
+     1.305418024931651
+    ],
+    [
+     0.7991684282381321,
+     -2.4915943014924804
+    ]
+   ],
+   "A_n": [
+    [
+     -2.5347357408876037,
+     6.402233253542766
+    ],
+    [
+     0.1629507751222681,
+     -2.4915943014924804
+    ]
+   ],
+   "B": [
+    4068.8688127500122,
+    8181.166782486256
+   ],
+   "BPR": 33.183474054739285,
+   "B_n": [
+    0.5144277225111992,
+    0.2109036206944199
+   ],
+   "F0_rel": 3.3733357889584047e-15,
+   "Fnet": 11128.41714509037,
+   "N_fan": 1231.5863978277137,
+   "Nc_fan": 1231.58638066,
+   "Ps3": 232.74471167379144,
+   "SM_fan": 5.588271604416096,
+   "SM_hpc": 29.558059138322456,
+   "SM_lpc": 35.41649453287298,
+   "T4": 2335.060889093497,
+   "TSFC": 0.1561515712614373,
+   "VAFN": 7507.0368730008,
+   "VBV": 0.12788953353799998,
+   "V_n": [
+    [
+     0.986983544285364,
+     0.988019008735164
+    ],
+    [
+     0.16082127754094366,
+     -0.15433223376205044
+    ]
+   ],
+   "V_raw": [
+    [
+     0.7812016009886503,
+     0.793831784446798
+    ],
+    [
+     0.6242788308222295,
+     -0.6081374005946456
+    ]
+   ],
+   "W_in": 1205.3806698508313,
+   "Wf": 0.4826999507940499,
+   "complex_pair": false,
+   "det": 5.27228425660652,
+   "diag_dominant": true,
+   "disc": 4.174856668506499,
+   "disc_n": 4.174856668506499,
+   "env": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "group": "SLS",
+   "gs_rho": 0.16518777592799452,
+   "id": "SLS_03",
+   "kappaV": 6.266795330488088,
+   "kappaV_raw": 1.278004415460088,
+   "label": "SLS part power 3 (Nc_fan 1232 rpm)",
+   "lam": [
+    [
+     -1.491541721178426,
+     0.0
+    ],
+    [
+     -3.534788321201658,
+     0.0
+    ]
+   ],
+   "own_vs_numpy_eig": 1.2563389077258623e-16,
+   "power": 0.38956332354668727,
+   "ref_method": "central difference + Richardson (2 levels), relative step 1e-05 and 5e-06",
+   "ref_rel_diff_A": 8.846626041602104e-09,
+   "ref_rel_diff_B": 3.0092907510674413e-09,
+   "stable": true,
+   "steady_resnorm": 4.3400672756906664e-14,
+   "tau_fast": 0.28290237183426253,
+   "tau_slow": 0.6704472196794653,
+   "tr": -5.026330042380084,
+   "x0": [
+    3817.917833265912,
+    18724.423935167255
+   ],
+   "z0": [
+    1205.3806698508313,
+    4.246384900571717,
+    2.0093679853971804,
+    1.7507398928658549,
+    33.183474054739285,
+    1.684562181861255,
+    3.600091499548646
+   ]
+  },
+  {
+   "A": [
+    [
+     -2.700049943520447,
+     1.4167199908395691
+    ],
+    [
+     0.9864193192406316,
+     -2.949033571280842
+    ]
+   ],
+   "A_n": [
+    [
+     -2.700049943520447,
+     6.505749067293241
+    ],
+    [
+     0.21480692760564654,
+     -2.949033571280842
+    ]
+   ],
+   "B": [
+    4020.6741988447443,
+    7947.104511153318
+   ],
+   "BPR": 33.149138657992495,
+   "B_n": [
+    0.5559003234321114,
+    0.23927299300215907
+   ],
+   "F0_rel": 3.320397589887144e-14,
+   "Fnet": 13411.898524548204,
+   "N_fan": 1344.9197327408585,
+   "Nc_fan": 1344.9197139933335,
+   "Ps3": 267.7489854073763,
+   "SM_fan": 6.350658337867017,
+   "SM_hpc": 29.010356350129733,
+   "SM_lpc": 32.97119839484271,
+   "T4": 2440.2008131915027,
+   "TSFC": 0.15472779804699238,
+   "VAFN": 7313.037511747266,
+   "VBV": 0.0530481716039999,
+   "V_n": [
+    [
+     0.9868838004680252,
+     0.9802305662965038
+    ],
+    [
+     0.16143222842353214,
+     -0.19785862856604317
+    ]
+   ],
+   "V_raw": [
+    [
+     0.7995512311952652,
+     0.7333988476798063
+    ],
+    [
+     0.6005978926820638,
+     -0.6797985953368337
+    ]
+   ],
+   "W_in": 1305.6925024602099,
+   "Wf": 0.5764426462036247,
+   "complex_pair": false,
+   "det": 6.565057958658178,
+   "diag_dominant": true,
+   "disc": 5.651912722566974,
+   "disc_n": 5.651912722566974,
+   "env": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "group": "SLS",
+   "gs_rho": 0.1755068524168224,
+   "id": "SLS_04",
+   "kappaV": 5.474991440769126,
+   "kappaV_raw": 1.1972463945499718,
+   "label": "SLS part power 4 (Nc_fan 1345 rpm)",
+   "lam": [
+    [
+     -1.6358541699152938,
+     0.0
+    ],
+    [
+     -4.013229344885995,
+     0.0
+    ]
+   ],
+   "own_vs_numpy_eig": 0.0,
+   "power": 0.4694992734522876,
+   "ref_method": "central difference + Richardson (2 levels), relative step 1e-05 and 5e-06",
+   "ref_rel_diff_A": 2.3132236686036087e-09,
+   "ref_rel_diff_B": 1.7942734149808704e-08,
+   "stable": true,
+   "steady_resnorm": 4.499001131210345e-14,
+   "tau_fast": 0.24917589154835787,
+   "tau_slow": 0.6113014340708506,
+   "tr": -5.649083514801289,
+   "x0": [
+    4169.251171496661,
+    19145.70422924682
+   ],
+   "z0": [
+    1305.6925024602099,
+    4.235085697547429,
+    2.0291742074693673,
+    1.7431218049553956,
+    33.149138657992495,
+    1.6165341776290916,
+    4.112082783857597
+   ]
+  },
+  {
+   "A": [
+    [
+     -3.0176551377849914,
+     1.550101777096212
+    ],
+    [
+     1.329668236504539,
+     -3.580667990106246
+    ]
+   ],
+   "A_n": [
+    [
+     -3.0176551377849914,
+     6.707005538481054
+    ],
+    [
+     0.3073086915656338,
+     -3.580667990106246
+    ]
+   ],
+   "B": [
+    3927.844756369477,
+    7658.751667369007
+   ],
+   "BPR": 32.59904617826032,
+   "B_n": [
+    0.5974737948826704,
+    0.26924899105713257
+   ],
+   "F0_rel": 4.38421489319064e-14,
+   "Fnet": 15940.211417772198,
+   "N_fan": 1458.2530676540034,
+   "Nc_fan": 1458.253047326667,
+   "Ps3": 307.01699382662497,
+   "SM_fan": 7.144643297110967,
+   "SM_hpc": 28.25037916353019,
+   "SM_lpc": 33.380359754954355,
+   "T4": 2551.3366906783676,
+   "TSFC": 0.15529860820527644,
+   "VAFN": 7129.503539667465,
+   "VBV": 0.008349390534666599,
+   "V_n": [
+    [
+     0.9848361940657826,
+     0.9677984553352834
+    ],
+    [
+     0.1734868031235352,
+     -0.25172633920716286
+    ]
+   ],
+   "V_raw": [
+    [
+     0.7953172011400899,
+     -0.6642273896454497
+    ],
+    [
+     0.6061934918577516,
+     0.7475305845547673
+    ]
+   ],
+   "W_in": 1404.888084888548,
+   "Wf": 0.6876368465771884,
+   "complex_pair": false,
+   "det": 8.7441000606923,
+   "diag_dominant": true,
+   "disc": 8.561467857295204,
+   "disc_n": 8.561467857295202,
+   "env": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "group": "SLS",
+   "gs_rho": 0.19075232856385918,
+   "id": "SLS_05",
+   "kappaV": 4.592131463054491,
+   "kappaV_raw": 1.078169928582089,
+   "label": "SLS part power 5 (Nc_fan 1458 rpm)",
+   "lam": [
+    [
+     -1.8361622596656062,
+     0.0
+    ],
+    [
+     -4.762160868225632,
+     0.0
+    ]
+   ],
+   "own_vs_numpy_eig": 0.0,
+   "power": 0.5580058382951426,
+   "ref_method": "central difference + Richardson (2 levels), relative step 1e-05 and 5e-06",
+   "ref_rel_diff_A": 1.2008267428755166e-09,
+   "ref_rel_diff_B": 6.448676563833961e-09,
+   "stable": true,
+   "steady_resnorm": 4.38421489319064e-14,
+   "tau_fast": 0.2099887063186501,
+   "tau_slow": 0.5446141781511813,
+   "tr": -6.598323127891238,
+   "x0": [
+    4520.5845097274105,
+    19559.738458406737
+   ],
+   "z0": [
+    1404.888084888548,
+    4.226096122235936,
+    2.0370551043466465,
+    1.7407845950674012,
+    32.59904617826032,
+    1.5933875342434374,
+    4.667677506168035
+   ]
+  },
+  {
+   "A": [
+    [
+     -3.1895435572896313,
+     1.6685819983869123
+    ],
+    [
+     1.5108116753934624,
+     -4.191238165272057
+    ]
+   ],
+   "A_n": [
+    [
+     -3.1895435572896313,
+     6.832219077753278
+    ],
+    [
+     0.3689742872447945,
+     -4.191238165272057
+    ]
+   ],
+   "B": [
+    3794.635186340354,
+    7440.84967572967
+   ],
+   "BPR": 31.41049578892164,
+   "B_n": [
+    0.6372035717731862,
+    0.3051521772351679
+   ],
+   "F0_rel": 4.395131289070325e-14,
+   "Fnet": 18712.767388399,
+   "N_fan": 1571.5864025671478,
+   "Nc_fan": 1571.58638066,
+   "Ps3": 349.87867860915344,
+   "SM_fan": 7.811116450795979,
+   "SM_hpc": 27.182395867909275,
+   "SM_lpc": 37.94975491041541,
+   "T4": 2669.2044170313925,
+   "TSFC": 0.15738836007460336,
+   "VAFN": 6931.4728375902,
+   "VBV": 0.0,
+   "V_n": [
+    [
+     0.9857953211462973,
+     0.9532549684280867
+    ],
+    [
+     0.1679511381505608,
+     -0.3021671146355401
+    ]
+   ],
+   "V_raw": [
+    [
+     0.8201531486209745,
+     -0.6103201762938156
+    ],
+    [
+     0.5721440490008631,
+     0.7921548348704854
+    ]
+   ],
+   "W_in": 1500.190188298077,
+   "Wf": 0.8181032699215658,
+   "complex_pair": false,
+   "det": 10.8472235225956,
+   "diag_dominant": true,
+   "disc": 11.087044745718277,
+   "disc_n": 11.087044745718277,
+   "env": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "group": "SLS",
+   "gs_rho": 0.1885762558775352,
+   "id": "SLS_06",
+   "kappaV": 4.124601157438217,
+   "kappaV_raw": 1.0485043576783297,
+   "label": "SLS part power 6 (Nc_fan 1572 rpm)",
+   "lam": [
+    [
+     -2.025530150461597,
+     0.0
+    ],
+    [
+     -5.355251572100091,
+     0.0
+    ]
+   ],
+   "own_vs_numpy_eig": 0.0,
+   "power": 0.6550624191686498,
+   "ref_method": "central difference + Richardson (2 levels), relative step 1e-05 and 5e-06",
+   "ref_rel_diff_A": 1.887888347680225e-09,
+   "ref_rel_diff_B": 7.519463831314203e-09,
+   "stable": true,
+   "steady_resnorm": 5.762142867741067e-14,
+   "tau_fast": 0.18673259071708645,
+   "tau_slow": 0.4936979090496928,
+   "tr": -7.380781722561688,
+   "x0": [
+    4871.917847958159,
+    19948.681034702156
+   ],
+   "z0": [
+    1500.190188298077,
+    4.214851849118081,
+    2.0282743634044245,
+    1.7369271279084257,
+    31.41049578892164,
+    1.6328027627349613,
+    5.255140050408612
+   ]
+  },
+  {
+   "A": [
+    [
+     -3.308790757189731,
+     1.6875065383283674
+    ],
+    [
+     1.4417283980552507,
+     -4.5577955953677725
+    ]
+   ],
+   "A_n": [
+    [
+     -3.3087907571897315,
+     6.566083589789393
+    ],
+    [
+     0.3705292606989114,
+     -4.557795595367772
+    ]
+   ],
+   "B": [
+    3652.8111752232853,
+    7271.9326317503965
+   ],
+   "BPR": 30.112656721833034,
+   "B_n": [
+    0.6777966944824655,
+    0.3467856575737877
+   ],
+   "F0_rel": 3.946960526600613e-14,
+   "Fnet": 21747.239564967604,
+   "N_fan": 1684.9197374802925,
+   "Nc_fan": 1684.9197139933333,
+   "Ps3": 396.619159692268,
+   "SM_fan": 8.541421508138848,
+   "SM_hpc": 25.992034774279464,
+   "SM_lpc": 44.32464696209189,
+   "T4": 2791.6848133735784,
+   "TSFC": 0.16043957297866765,
+   "VAFN": 6734.295317672067,
+   "VBV": 0.0,
+   "V_n": [
+    [
+     0.9873211423224917,
+     0.9435653637920582
+    ],
+    [
+     0.15873550933237998,
+     -0.33118635879510616
+    ]
+   ],
+   "V_raw": [
+    [
+     0.847780673746701,
+     -0.5907767316967376
+    ],
+    [
+     0.5303469894527448,
+     0.806835084317558
+    ]
+   ],
+   "W_in": 1593.2557587995723,
+   "Wf": 0.9691993970189412,
+   "complex_pair": false,
+   "det": 12.647865840901034,
+   "diag_dominant": true,
+   "disc": 11.29171747863983,
+   "disc_n": 11.291717478639825,
+   "env": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "group": "SLS",
+   "gs_rho": 0.1613261497164467,
+   "id": "SLS_07",
+   "kappaV": 3.941213143831537,
+   "kappaV_raw": 1.0758126613134282,
+   "label": "SLS part power 7 (Nc_fan 1685 rpm)",
+   "lam": [
+    [
+     -2.253135633171571,
+     0.0
+    ],
+    [
+     -5.613450719385932,
+     0.0
+    ]
+   ],
+   "own_vs_numpy_eig": 0.0,
+   "power": 0.7612876847119658,
+   "ref_method": "central difference + Richardson (2 levels), relative step 1e-05 and 5e-06",
+   "ref_rel_diff_A": 4.436579431198227e-09,
+   "ref_rel_diff_B": 8.049136759419861e-09,
+   "stable": true,
+   "steady_resnorm": 6.645365497156158e-14,
+   "tau_fast": 0.1781435430699554,
+   "tau_slow": 0.44382592209612104,
+   "tr": -7.866586352557503,
+   "x0": [
+    5223.251186188907,
+    20323.656898512912
+   ],
+   "z0": [
+    1593.2557587995723,
+    4.199307207584422,
+    2.0133722035784904,
+    1.7380586084665741,
+    30.112656721833034,
+    1.6969002713837473,
+    5.8742986190384805
+   ]
+  },
+  {
+   "A": [
+    [
+     -3.321977242126931,
+     1.5783795225833537
+    ],
+    [
+     1.0402327781006302,
+     -4.5382775661644095
+    ]
+   ],
+   "A_n": [
+    [
+     -3.321977242126931,
+     5.859425927837257
+    ],
+    [
+     0.28021211222650527,
+     -4.5382775661644095
+    ]
+   ],
+   "B": [
+    3529.16779413482,
+    7079.71373868396
+   ],
+   "BPR": 28.766678351231253,
+   "B_n": [
+    0.7229210877752085,
+    0.3906525407155441
+   ],
+   "F0_rel": 4.144850104587919e-14,
+   "Fnet": 25022.889661509373,
+   "N_fan": 1798.2530723934374,
+   "Nc_fan": 1798.2530473266668,
+   "Ps3": 447.5004663802429,
+   "SM_fan": 8.78752475337107,
+   "SM_hpc": 24.630487126494767,
+   "SM_lpc": 50.923513794495456,
+   "T4": 2916.3829225378945,
+   "TSFC": 0.1642843261442787,
+   "VAFN": 6508.5288444001335,
+   "VBV": 0.0,
+   "V_n": [
+    [
+     0.9905751384537387,
+     0.9450737101636777
+    ],
+    [
+     0.13697041679631683,
+     -0.32685728132850417
+    ]
+   ],
+   "V_raw": [
+    [
+     0.8896391871216768,
+     -0.6144764129179554
+    ],
+    [
+     0.4566641180752899,
+     0.7889351925015659
+    ]
+   ],
+   "W_in": 1679.327685745897,
+   "Wf": 1.1419079350621404,
+   "complex_pair": false,
+   "det": 13.434172677579337,
+   "diag_dominant": true,
+   "disc": 8.046914940949788,
+   "disc_n": 8.046914940949788,
+   "env": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "group": "SLS",
+   "gs_rho": 0.10890661636549515,
+   "id": "SLS_08",
+   "kappaV": 4.173206680935455,
+   "kappaV_raw": 1.20754369986208,
+   "label": "SLS part power 8 (Nc_fan 1798 rpm)",
+   "lam": [
+    [
+     -2.511773169394193,
+     0.0
+    ],
+    [
+     -5.348481638897147,
+     0.0
+    ]
+   ],
+   "own_vs_numpy_eig": 8.303089359424883e-17,
+   "power": 0.8759556668470367,
+   "ref_method": "central difference + Richardson (2 levels), relative step 1e-05 and 5e-06",
+   "ref_rel_diff_A": 1.6660253016682312e-09,
+   "ref_rel_diff_B": 1.981561818099853e-08,
+   "stable": true,
+   "steady_resnorm": 4.144850104587919e-14,
+   "tau_fast": 0.18696895072564917,
+   "tau_slow": 0.39812512219850926,
+   "tr": -7.860254808291341,
+   "x0": [
+    5574.584524419656,
+    20694.557064351353
+   ],
+   "z0": [
+    1679.327685745897,
+    4.182370557994271,
+    2.0035077186358583,
+    1.7312626549282584,
+    28.766678351231253,
+    1.7736865698467694,
+    6.516174086900235
+   ]
+  },
+  {
+   "A": [
+    [
+     -3.596561715416148,
+     1.7096129071885042
+    ],
+    [
+     1.0771780959830597,
+     -5.089526116057227
+    ]
+   ],
+   "A_n": [
+    [
+     -3.596561715416148,
+     6.076265528826437
+    ],
+    [
+     0.303073913984969,
+     -5.089526116057227
+    ]
+   ],
+   "B": [
+    3400.079626752684,
+    6897.421045855608
+   ],
+   "BPR": 27.549286735893663,
+   "B_n": [
+    0.7675416400421845,
+    0.4380872761714134
+   ],
+   "F0_rel": 1.546199572809905e-14,
+   "Fnet": 28566.388241517,
+   "N_fan": 1911.5864073065823,
+   "Nc_fan": 1911.58638066,
+   "Ps3": 502.49796311443174,
+   "SM_fan": 9.31002167198643,
+   "SM_hpc": 23.221434115221445,
+   "SM_lpc": 59.0216331764225,
+   "T4": 3042.5370294569257,
+   "TSFC": 0.16858372737793634,
+   "VAFN": 6319.6561416424,
+   "VBV": 0.0,
+   "V_n": [
+    [
+     0.9913948306950294,
+     0.935481869462087
+    ],
+    [
+     0.1309056517923279,
+     -0.35337469053077203
+    ]
+   ],
+   "V_raw": [
+    [
+     0.9052674422697621,
+     -0.597346465323302
+    ],
+    [
+     0.42484215653153257,
+     0.80198329182456
+    ]
+   ],
+   "W_in": 1766.9581740357708,
+   "Wf": 1.337730057633386,
+   "complex_pair": false,
+   "det": 16.46323720238869,
+   "diag_dominant": true,
+   "disc": 9.595173006515083,
+   "disc_n": 9.59517300651508,
+   "env": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "group": "SLS",
+   "gs_rho": 0.10060520199789989,
+   "id": "SLS_09",
+   "kappaV": 3.9788455812884336,
+   "kappaV_raw": 1.2247984500211655,
+   "label": "SLS max power (Nc_fan 1912 rpm)",
+   "lam": [
+    [
+     -2.7942401025864325,
+     0.0
+    ],
+    [
+     -5.891847728886943,
+     0.0
+    ]
+   ],
+   "own_vs_numpy_eig": 0.0,
+   "power": 1.0,
+   "ref_method": "central difference + Richardson (2 levels), relative step 1e-05 and 5e-06",
+   "ref_rel_diff_A": 2.111191713509164e-09,
+   "ref_rel_diff_B": 4.721048985645592e-09,
+   "stable": true,
+   "steady_resnorm": 3.191469158177171e-14,
+   "tau_fast": 0.16972604283324116,
+   "tau_slow": 0.3578790523671785,
+   "tr": -8.686087831473376,
+   "x0": [
+    5925.917862650405,
+    21061.756309909088
+   ],
+   "z0": [
+    1766.9581740357708,
+    4.163976944236493,
+    2.007872086901576,
+    1.743402584715151,
+    27.549286735893663,
+    1.8636484297283111,
+    7.169868813810945
+   ]
+  },
+  {
+   "A": [
+    [
+     -1.1405806179207576,
+     0.31231643009278137
+    ],
+    [
+     0.1332781773274926,
+     -0.3854709219942434
+    ]
+   ],
+   "A_n": [
+    [
+     -1.1405806179207576,
+     1.6968322574725092
+    ],
+    [
+     0.024530983760408347,
+     -0.38547092199424343
+    ]
+   ],
+   "B": [
+    5035.735248032607,
+    9169.607294281013
+   ],
+   "BPR": 32.56280418207949,
+   "B_n": [
+    0.1801602331941365,
+    0.06038133389673445
+   ],
+   "F0_rel": 1.692529644460582e-14,
+   "Fnet": 209.36021832400547,
+   "N_fan": 937.22201167416,
+   "Nc_fan": 1012.2716372477049,
+   "Ps3": 50.000000000000384,
+   "SM_fan": 4.630119435964911,
+   "SM_hpc": 21.685787449100047,
+   "SM_lpc": 40.83568096907202,
+   "T4": 1987.2661872331148,
+   "TSFC": 1.7873456931063438,
+   "VAFN": 2898.62945282752,
+   "VBV": 0.8130023980550491,
+   "V_n": [
+    [
+     0.9031303953505888,
+     0.9995379745569589
+    ],
+    [
+     0.42936638083796125,
+     -0.03039469392134854
+    ]
+   ],
+   "V_raw": [
+    [
+     0.36103660381427377,
+     0.9866256140123838
+    ],
+    [
+     0.932551645061149,
+     -0.16300275388681873
+    ]
+   ],
+   "W_in": 392.4578815171826,
+   "Wf": 0.10394419014700418,
+   "complex_pair": false,
+   "det": 0.39803569784648307,
+   "diag_dominant": true,
+   "disc": 0.7366905110910135,
+   "disc_n": 0.7366905110910135,
+   "env": [
+    35000.0,
+    0.8,
+    0.0
+   ],
+   "group": "CRUISE",
+   "gs_rho": 0.09467520775022217,
+   "id": "CRUISE_00",
+   "kappaV": 4.138385075125415,
+   "kappaV_raw": 1.2301189417164335,
+   "label": "35k ft / M0.8 idle (Nc_fan 1012 rpm)",
+   "lam": [
+    [
+     -0.33387238505560624,
+     0.0
+    ],
+    [
+     -1.1921791548593947,
+     0.0
+    ]
+   ],
+   "own_vs_numpy_eig": 4.6562759468651164e-17,
+   "power": 0.03434943362426067,
+   "ref_method": "central difference + Richardson (2 levels), relative step 1e-05 and 5e-06",
+   "ref_rel_diff_A": 3.893667175031445e-09,
+   "ref_rel_diff_B": 2.3236334000852632e-08,
+   "stable": true,
+   "steady_resnorm": 8.543275312914288e-14,
+   "tau_fast": 0.8388001047694377,
+   "tau_slow": 2.9951563674050212,
+   "tr": -1.526051539915001,
+   "x0": [
+    2905.388236189896,
+    15785.133296329004
+   ],
+   "z0": [
+    392.4578815171826,
+    4.273300923762065,
+    1.7405592961638503,
+    1.751615468953203,
+    32.56280418207949,
+    1.87272718661915,
+    3.254722170706748
+   ]
+  },
+  {
+   "A": [
+    [
+     -1.2126032829733595,
+     0.5485586438122336
+    ],
+    [
+     0.4005790567870922,
+     -0.8922182215473728
+    ]
+   ],
+   "A_n": [
+    [
+     -1.2126032829733595,
+     2.6539508161256777
+    ],
+    [
+     0.08279773038578617,
+     -0.8922182215473728
+    ]
+   ],
+   "B": [
+    4575.468477858207,
+    8772.511220589886
+   ],
+   "BPR": 32.99861713688795,
+   "B_n": [
+    0.1953189323437382,
+    0.07740390995030781
+   ],
+   "F0_rel": 1.980082646768687e-14,
+   "Fnet": 527.9949780151437,
+   "N_fan": 1115.4780791452556,
+   "Nc_fan": 1204.8018584980327,
+   "Ps3": 70.67197405734252,
+   "SM_fan": 5.451644686068547,
+   "SM_hpc": 23.60358404861332,
+   "SM_lpc": 36.92615320954129,
+   "T4": 2101.0229501653193,
+   "TSFC": 1.0064778391783105,
+   "VAFN": 3312.0358842608885,
+   "VBV": 0.4637575839525574,
+   "V_n": [
+    [
+     0.970819818901782,
+     0.9921185621350229
+    ],
+    [
+     0.2398100899201522,
+     -0.12530266823629505
+    ]
+   ],
+   "V_raw": [
+    [
+     0.6417344507554775,
+     0.8533104820088241
+    ],
+    [
+     0.7669269161488372,
+     -0.5214031274300804
+    ]
+   ],
+   "W_in": 460.348044919011,
+   "Wf": 0.1476153457138004,
+   "complex_pair": false,
+   "det": 0.8621656404462855,
+   "diag_dominant": true,
+   "disc": 0.9816110041077774,
+   "disc_n": 0.9816110041077774,
+   "env": [
+    35000.0,
+    0.8,
+    0.0
+   ],
+   "group": "CRUISE",
+   "gs_rho": 0.20310540185848025,
+   "id": "CRUISE_01",
+   "kappaV": 5.376252506070208,
+   "kappaV_raw": 1.1604518114093965,
+   "label": "35k ft / M0.8 part power 1 (Nc_fan 1205 rpm)",
+   "lam": [
+    [
+     -0.5570293325170089,
+     0.0
+    ],
+    [
+     -1.5477921720037233,
+     0.0
+    ]
+   ],
+   "own_vs_numpy_eig": 1.4345892745896194e-16,
+   "power": 0.08662738602615709,
+   "ref_method": "central difference + Richardson (2 levels), relative step 1e-05 and 5e-06",
+   "ref_rel_diff_A": 2.7158522824833332e-09,
+   "ref_rel_diff_B": 2.7975696635343483e-08,
+   "stable": true,
+   "steady_resnorm": 7.184231534292246e-14,
+   "tau_fast": 0.6460815722471521,
+   "tau_slow": 1.7952375963423164,
+   "tr": -2.104821504520732,
+   "x0": [
+    3457.9820453502925,
+    16729.86903939236
+   ],
+   "z0": [
+    460.348044919011,
+    4.262257825110891,
+    1.799348734894457,
+    1.7516269495283494,
+    32.99861713688795,
+    1.717794399211651,
+    4.5118041551955885
+   ]
+  },
+  {
+   "A": [
+    [
+     -1.3249860956828166,
+     0.6113396373865967
+    ],
+    [
+     0.463761801330644,
+     -1.1033161241251441
+    ]
+   ],
+   "A_n": [
+    [
+     -1.3249860956828166,
+     2.6604771209824882
+    ],
+    [
+     0.10656583709110459,
+     -1.1033161241251441
+    ]
+   ],
+   "B": [
+    4420.752009244474,
+    8410.187058790654
+   ],
+   "BPR": 33.02258942166334,
+   "B_n": [
+    0.2167023099869728,
+    0.09473186115300739
+   ],
+   "F0_rel": 1.45272188921432e-14,
+   "Fnet": 927.339955503794,
+   "N_fan": 1293.7341466163512,
+   "Nc_fan": 1397.3320797483605,
+   "Ps3": 92.0760069920501,
+   "SM_fan": 6.862548645507577,
+   "SM_hpc": 24.710337728330376,
+   "SM_lpc": 32.569967752401176,
+   "T4": 2220.9462251747964,
+   "TSFC": 0.7631987513471252,
+   "VAFN": 3710.530763484139,
+   "VBV": 0.2524011282264756,
+   "V_n": [
+    [
+     0.9710298170997334,
+     0.98701083452033
+    ],
+    [
+     0.23895835265430407,
+     -0.16065370378389054
+    ]
+   ],
+   "V_raw": [
+    [
+     0.6824833126264044,
+     0.8160193859056671
+    ],
+    [
+     0.7309011752531867,
+     -0.5780245339309898
+    ]
+   ],
+   "W_in": 528.013532362171,
+   "Wf": 0.19659574892077622,
+   "complex_pair": false,
+   "det": 1.1783625521492418,
+   "diag_dominant": true,
+   "disc": 1.1832014621273026,
+   "disc_n": 1.1832014621273026,
+   "env": [
+    35000.0,
+    0.8,
+    0.0
+   ],
+   "group": "CRUISE",
+   "gs_rho": 0.19393948736547922,
+   "id": "CRUISE_02",
+   "kappaV": 4.899853795884911,
+   "kappaV_raw": 1.1448340329918754,
+   "label": "35k ft / M0.8 part power 2 (Nc_fan 1397 rpm)",
+   "lam": [
+    [
+     -0.6702757882246219,
+     0.0
+    ],
+    [
+     -1.758026431583339,
+     0.0
+    ]
+   ],
+   "own_vs_numpy_eig": 1.2630333704655983e-16,
+   "power": 0.152147349213239,
+   "ref_method": "central difference + Richardson (2 levels), relative step 1e-05 and 5e-06",
+   "ref_rel_diff_A": 1.6701592870972473e-09,
+   "ref_rel_diff_B": 2.1788475683275193e-09,
+   "stable": true,
+   "steady_resnorm": 4.7158790923780134e-14,
+   "tau_fast": 0.568819661658537,
+   "tau_slow": 1.4919232017148163,
+   "tr": -2.4283022198079607,
+   "x0": [
+    4010.5758545106887,
+    17453.547341545916
+   ],
+   "z0": [
+    528.013532362171,
+    4.247555391439931,
+    1.8397972308229644,
+    1.7493446775024684,
+    33.02258942166334,
+    1.602653082786391,
+    5.725490112582291
+   ]
+  },
+  {
+   "A": [
+    [
+     -1.5447403179333132,
+     0.7442712763131056
+    ],
+    [
+     0.6268232576604811,
+     -1.4606442594213027
+    ]
+   ],
+   "A_n": [
+    [
+     -1.5447403179333132,
+     2.9657600164382565
+    ],
+    [
+     0.15730421322558058,
+     -1.4606442594213027
+    ]
+   ],
+   "B": [
+    4197.0521801813065,
+    8221.251071941655
+   ],
+   "BPR": 32.51930553237589,
+   "B_n": [
+    0.23869209558268237,
+    0.11733479878968954
+   ],
+   "F0_rel": 2.946459670138179e-15,
+   "Fnet": 1493.514150458037,
+   "N_fan": 1471.990214087447,
+   "Nc_fan": 1589.8623009986884,
+   "Ps3": 118.05422262731807,
+   "SM_fan": 8.063243742178528,
+   "SM_hpc": 25.529257143252337,
+   "SM_lpc": 29.105902263180777,
+   "T4": 2351.261569849303,
+   "TSFC": 0.6255376357874752,
+   "VAFN": 4040.1714196578228,
+   "VBV": 0.08811015920104928,
+   "V_n": [
+    [
+     0.9712927729675466,
+     0.9773441978551233
+    ],
+    [
+     0.23788726149378822,
+     -0.21165613366714803
+    ]
+   ],
+   "V_raw": [
+    [
+     0.7156616653400916,
+     0.7570781872068378
+    ],
+    [
+     0.698447120949501,
+     -0.6533242827689849
+    ]
+   ],
+   "W_in": 591.588634931588,
+   "Wf": 0.25951369741462776,
+   "complex_pair": false,
+   "det": 1.789789531684227,
+   "diag_dominant": true,
+   "disc": 1.873178331064075,
+   "disc_n": 1.8731783310640748,
+   "env": [
+    35000.0,
+    0.8,
+    0.0
+   ],
+   "group": "CRUISE",
+   "gs_rho": 0.2067647128943798,
+   "id": "CRUISE_03",
+   "kappaV": 4.33470270456328,
+   "kappaV_raw": 1.089488835535121,
+   "label": "35k ft / M0.8 part power 3 (Nc_fan 1590 rpm)",
+   "lam": [
+    [
+     -0.8183717623404028,
+     0.0
+    ],
+    [
+     -2.187012815014213,
+     0.0
+    ]
+   ],
+   "own_vs_numpy_eig": 1.0152871688755434e-16,
+   "power": 0.24503874512902213,
+   "ref_method": "central difference + Richardson (2 levels), relative step 1e-05 and 5e-06",
+   "ref_rel_diff_A": 2.8931751751777212e-09,
+   "ref_rel_diff_B": 7.74853497383365e-09,
+   "stable": true,
+   "steady_resnorm": 3.2513887155077113e-15,
+   "tau_fast": 0.4572446915421943,
+   "tau_slow": 1.2219385443360993,
+   "tr": -3.005384577354616,
+   "x0": [
+    4563.169663671086,
+    18183.243888947876
+   ],
+   "z0": [
+    591.588634931588,
+    4.230773233252695,
+    1.9036656076554244,
+    1.7440343359607173,
+    32.51930553237589,
+    1.5014928971861665,
+    7.0507153548019526
+   ]
+  },
+  {
+   "A": [
+    [
+     -1.7676164857815384,
+     0.8664944745177645
+    ],
+    [
+     0.9237868353696612,
+     -2.048406970119975
+    ]
+   ],
+   "A_n": [
+    [
+     -1.7676164857815384,
+     3.1962578956608723
+    ],
+    [
+     0.25043541998495633,
+     -2.048406970119975
+    ]
+   ],
+   "B": [
+    3973.6529020923003,
+    8001.532069830981
+   ],
+   "BPR": 30.819204403677972,
+   "B_n": [
+    0.2653747355746123,
+    0.1448661036967508
+   ],
+   "F0_rel": 3.990954288856854e-15,
+   "Fnet": 2265.0548032596907,
+   "N_fan": 1650.2462815585427,
+   "Nc_fan": 1782.3925222490163,
+   "Ps3": 149.1052964130221,
+   "SM_fan": 8.855606150339094,
+   "SM_hpc": 25.479728095765612,
+   "SM_lpc": 30.65463678980789,
+   "T4": 2498.567546197502,
+   "TSFC": 0.5430050751675091,
+   "VAFN": 4296.2231762538395,
+   "VBV": 0.0035214955501967314,
+   "V_n": [
+    [
+     0.9725160237712113,
+     0.9503990689640774
+    ],
+    [
+     0.23283595836604137,
+     -0.31103313282062917
+    ]
+   ],
+   "V_raw": [
+    [
+     0.7495453008690101,
+     -0.6379249864620099
+    ],
+    [
+     0.6619530511638914,
+     0.7700985077556276
+    ]
+   ],
+   "W_in": 650.7231756144324,
+   "Wf": 0.3416489593618211,
+   "complex_pair": false,
+   "det": 2.8203417414938157,
+   "diag_dominant": true,
+   "disc": 3.280668050015267,
+   "disc_n": 3.280668050015267,
+   "env": [
+    35000.0,
+    0.8,
+    0.0
+   ],
+   "group": "CRUISE",
+   "gs_rho": 0.22107176483218932,
+   "id": "CRUISE_04",
+   "kappaV": 3.535621207191002,
+   "kappaV_raw": 1.03213133426753,
+   "label": "35k ft / M0.8 part power 4 (Nc_fan 1782 rpm)",
+   "lam": [
+    [
+     -1.0023810016037444,
+     0.0
+    ],
+    [
+     -2.813642454297769,
+     0.0
+    ]
+   ],
+   "own_vs_numpy_eig": 7.891713625015279e-17,
+   "power": 0.3716243240608072,
+   "ref_method": "central difference + Richardson (2 levels), relative step 1e-05 and 5e-06",
+   "ref_rel_diff_A": 1.5107574520483787e-09,
+   "ref_rel_diff_B": 8.106146533961987e-09,
+   "stable": true,
+   "steady_resnorm": 1.0105139010738822e-14,
+   "tau_fast": 0.35541118540933475,
+   "tau_slow": 0.9976246540986561,
+   "tr": -3.8160234559015134,
+   "x0": [
+    5115.763472831482,
+    18870.633192982794
+   ],
+   "z0": [
+    650.7231756144324,
+    4.203011924330249,
+    1.9522453328569607,
+    1.7388977661731964,
+    30.819204403677972,
+    1.5041552510063876,
+    8.412932303625771
+   ]
+  },
+  {
+   "A": [
+    [
+     -1.8512913690008934,
+     0.8493323694139667
+    ],
+    [
+     1.0307699589683927,
+     -2.519338943867229
+    ]
+   ],
+   "A_n": [
+    [
+     -1.8512913690008936,
+     2.9184348267501576
+    ],
+    [
+     0.29997801682837083,
+     -2.5193389438672296
+    ]
+   ],
+   "B": [
+    3718.9643086603596,
+    7596.431097486548
+   ],
+   "BPR": 27.836200611634137,
+   "B_n": [
+    0.2966539449350294,
+    0.17634591237797126
+   ],
+   "F0_rel": 8.96079019108152e-15,
+   "Fnet": 3282.9852631629983,
+   "N_fan": 1828.5023490296383,
+   "Nc_fan": 1974.922743499344,
+   "Ps3": 185.47438781511582,
+   "SM_fan": 9.396966543111345,
+   "SM_hpc": 23.869904141976694,
+   "SM_lpc": 44.95585904300516,
+   "T4": 2676.2822793136406,
+   "TSFC": 0.4958141324765043,
+   "VAFN": 4478.1982381445605,
+   "VBV": 0.0,
+   "V_n": [
+    [
+     0.9754070429357712,
+     0.9102535941721419
+    ],
+    [
+     0.22041120795298644,
+     -0.4140511976757196
+    ]
+   ],
+   "V_raw": [
+    [
+     0.7898556654246723,
+     -0.5389269534169239
+    ],
+    [
+     0.6132927749423991,
+     0.8423525027449928
+    ]
+   ],
+   "W_in": 705.1788187138642,
+   "Wf": 0.4521529139411972,
+   "complex_pair": false,
+   "det": 3.788564150797866,
+   "diag_dominant": true,
+   "disc": 3.9481527285702414,
+   "disc_n": 3.948152728570242,
+   "env": [
+    35000.0,
+    0.8,
+    0.0
+   ],
+   "group": "CRUISE",
+   "gs_rho": 0.18770595569411508,
+   "id": "CRUISE_05",
+   "kappaV": 2.9720604725812887,
+   "kappaV_raw": 1.0954728463835508,
+   "label": "35k ft / M0.8 part power 5 (Nc_fan 1975 rpm)",
+   "lam": [
+    [
+     -1.1918172036719228,
+     0.0
+    ],
+    [
+     -3.1788131091962,
+     0.0
+    ]
+   ],
+   "own_vs_numpy_eig": 1.3970283706372276e-16,
+   "power": 0.5386347286470764,
+   "ref_method": "central difference + Richardson (2 levels), relative step 1e-05 and 5e-06",
+   "ref_rel_diff_A": 1.6027476164116816e-09,
+   "ref_rel_diff_B": 5.572955298582458e-09,
+   "stable": true,
+   "steady_resnorm": 1.1125948698698855e-14,
+   "tau_fast": 0.3145828224713914,
+   "tau_slow": 0.8390548457591108,
+   "tr": -4.370630312868123,
+   "x0": [
+    5668.357281991879,
+    19477.335255269183
+   ],
+   "z0": [
+    705.1788187138642,
+    4.1691462756321895,
+    1.9466840872785607,
+    1.7370663057024855,
+    27.836200611634137,
+    1.6971186469911959,
+    9.662842389965443
+   ]
+  },
+  {
+   "A": [
+    [
+     -1.7979295483352145,
+     0.6108177949107552
+    ],
+    [
+     0.4180099447696799,
+     -2.1597127828813183
+    ]
+   ],
+   "A_n": [
+    [
+     -1.7979295483352145,
+     1.9714567371343146
+    ],
+    [
+     0.12951230828738547,
+     -2.1597127828813183
+    ]
+   ],
+   "B": [
+    3436.831327228807,
+    7198.540846980295
+   ],
+   "BPR": 25.548882979649907,
+   "B_n": [
+    0.32799176599046115,
+    0.21284998597813296
+   ],
+   "F0_rel": 7.204254989845113e-16,
+   "Fnet": 4551.492484185172,
+   "N_fan": 2006.758416500734,
+   "Nc_fan": 2167.452964749672,
+   "Ps3": 226.31900513087504,
+   "SM_fan": 10.511206261601323,
+   "SM_hpc": 21.23917412535881,
+   "SM_lpc": 62.871064067555615,
+   "T4": 2883.456787175201,
+   "TSFC": 0.4695806369951323,
+   "VAFN": 4639.896379814626,
+   "VBV": 0.0,
+   "V_n": [
+    [
+     0.9841006433870518,
+     0.9396860862154994
+    ],
+    [
+     0.17761172169986664,
+     -0.3420380963767009
+    ]
+   ],
+   "V_raw": [
+    [
+     0.864086212738678,
+     -0.6481797412499504
+    ],
+    [
+     0.5033438357176219,
+     0.7614873754916411
+    ]
+   ],
+   "W_in": 760.6866471744482,
+   "Wf": 0.5936924277783971,
+   "complex_pair": false,
+   "det": 3.627683515544615,
+   "diag_dominant": true,
+   "disc": 1.152198759658571,
+   "disc_n": 1.1521987596585708,
+   "env": [
+    35000.0,
+    0.8,
+    0.0
+   ],
+   "group": "CRUISE",
+   "gs_rho": 0.06575512780023489,
+   "id": "CRUISE_06",
+   "kappaV": 3.7020829464027485,
+   "kappaV_raw": 1.1956266896219305,
+   "label": "35k ft / M0.8 part power 6 (Nc_fan 2167 rpm)",
+   "lam": [
+    [
+     -1.442118557160494,
+     0.0
+    ],
+    [
+     -2.5155237740560388,
+     0.0
+    ]
+   ],
+   "own_vs_numpy_eig": 0.0,
+   "power": 0.7467569064858661,
+   "ref_method": "central difference + Richardson (2 levels), relative step 1e-05 and 5e-06",
+   "ref_rel_diff_A": 6.699325831844378e-09,
+   "ref_rel_diff_B": 4.31365570195598e-09,
+   "stable": true,
+   "steady_resnorm": 9.718154137593357e-15,
+   "tau_fast": 0.3975315241754192,
+   "tau_slow": 0.69342426462425,
+   "tr": -3.9576423312165327,
+   "x0": [
+    6220.951091152276,
+    20078.550497742337
+   ],
+   "z0": [
+    760.6866471744482,
+    4.133836805968784,
+    1.9268830497395313,
+    1.8036089424218487,
+    25.548882979649907,
+    1.9325632878371701,
+    10.620955175283067
+   ]
+  },
+  {
+   "A": [
+    [
+     -1.6965524716371219,
+     0.18943975946057603
+    ],
+    [
+     -0.6143547144829657,
+     -1.0967985506148903
+    ]
+   ],
+   "A_n": [
+    [
+     -1.6965524716371219,
+     0.5832577527509581
+    ],
+    [
+     -0.19953992687829336,
+     -1.0967985506148903
+    ]
+   ],
+   "B": [
+    3107.4528077836144,
+    6759.896228550156
+   ],
+   "BPR": 23.947509753661844,
+   "B_n": [
+    0.3588045993132684,
+    0.2535152575798859
+   ],
+   "F0_rel": 5.616817169437045e-15,
+   "Fnet": 6095.012238459047,
+   "N_fan": 2185.0144839718296,
+   "Nc_fan": 2359.983186,
+   "Ps3": 271.41109628484844,
+   "SM_fan": 11.752342946189522,
+   "SM_hpc": 17.252729222110073,
+   "SM_lpc": 83.82635381169807,
+   "T4": 3162.643405221144,
+   "TSFC": 0.4619525750403169,
+   "VAFN": 4767.5058849,
+   "VBV": 0.0,
+   "V_n": [
+    [
+     [
+      0.8631882009544409,
+      0.0
+     ],
+     [
+      0.8631882009544409,
+      0.0
+     ]
+    ],
+    [
+     [
+      0.443800794469338,
+      0.2407217990989187
+     ],
+     [
+      0.443800794469338,
+      -0.2407217990989187
+     ]
+    ]
+   ],
+   "V_raw": [
+    [
+     [
+      0.4267376827040764,
+      -0.23146660394481564
+     ],
+     [
+      0.4267376827040764,
+      0.23146660394481564
+     ]
+    ],
+    [
+     [
+      0.8742529161624849,
+      -0.0
+     ],
+     [
+      0.8742529161624849,
+      -0.0
+     ]
+    ]
+   ],
+   "W_in": 814.5190612388521,
+   "Wf": 0.7821129440162229,
+   "complex_pair": true,
+   "det": 1.9771595012688288,
+   "diag_dominant": true,
+   "disc": -0.1058280715589544,
+   "disc_n": -0.1058280715589544,
+   "env": [
+    35000.0,
+    0.8,
+    0.0
+   ],
+   "group": "CRUISE",
+   "gs_rho": 0.06254551384797542,
+   "id": "CRUISE_07",
+   "kappaV": 4.5949628188687655,
+   "kappaV_raw": 4.73027526035682,
+   "label": "35k ft / M0.8 max cruise (Nc_fan 2360 rpm)",
+   "lam": [
+    [
+     -1.396675511126006,
+     0.16265613388292063
+    ],
+    [
+     -1.396675511126006,
+     -0.16265613388292063
+    ]
+   ],
+   "own_vs_numpy_eig": 1.9739192638769596e-17,
+   "power": 1.0,
+   "ref_method": "central difference + Richardson (2 levels), relative step 1e-05 and 5e-06",
+   "ref_rel_diff_A": 2.106180421263695e-08,
+   "ref_rel_diff_B": 6.205128372734927e-09,
+   "stable": true,
+   "steady_resnorm": 5.670748462461659e-15,
+   "tau_fast": 0.7159859194450939,
+   "tau_slow": 0.7159859194450939,
+   "tr": -2.793351022252012,
+   "x0": [
+    6773.544900312671,
+    20854.769811594168
+   ],
+   "z0": [
+    814.5190612388521,
+    4.098836733839279,
+    1.981082284965371,
+    1.9837787430589604,
+    23.947509753661844,
+    2.1960755041846234,
+    11.149379544757286
+   ]
+  },
+  {
+   "A": [
+    [
+     -1.6966499718820929,
+     0.1914411276140092
+    ],
+    [
+     -0.6054306220308328,
+     -1.1047796204232778
+    ]
+   ],
+   "A_n": [
+    [
+     -1.6966499718820929,
+     0.5893059895313949
+    ],
+    [
+     -0.19667935339635453,
+     -1.1047796204232778
+    ]
+   ],
+   "B": [
+    3108.374063274259,
+    6762.690856861138
+   ],
+   "BPR": 23.98400908719168,
+   "B_n": [
+    0.35852790112254257,
+    0.25339824674018996
+   ],
+   "F0_rel": 4.22916688163827e-15,
+   "Fnet": 6087.624462485572,
+   "N_fan": 2185.0144839718296,
+   "Nc_fan": 2359.983186,
+   "Ps3": 271.2337651097839,
+   "SM_fan": 11.911229590623973,
+   "SM_hpc": 17.277742341952663,
+   "SM_lpc": 83.74160530053999,
+   "T4": 3161.3781418436733,
+   "TSFC": 0.4620195400576248,
+   "VAFN": 4775.22,
+   "VBV": 0.0,
+   "V_n": [
+    [
+     [
+      0.8658909566201577,
+      0.0
+     ],
+     [
+      0.8658909566201577,
+      0.0
+     ]
+    ],
+    [
+     [
+      0.43482943829173437,
+      0.24729781810263338
+     ],
+     [
+      0.43482943829173437,
+      -0.24729781810263338
+     ]
+    ]
+   ],
+   "V_raw": [
+    [
+     [
+      0.4260594307239386,
+      -0.24231010672600758
+     ],
+     [
+      0.4260594307239386,
+      0.24231010672600758
+     ]
+    ],
+    [
+     [
+      0.871641654391083,
+      -0.0
+     ],
+     [
+      0.871641654391083,
+      -0.0
+     ]
+    ]
+   ],
+   "W_in": 815.3610505215979,
+   "Wf": 0.7812781817225359,
+   "complex_pair": true,
+   "det": 1.9903286329006973,
+   "diag_dominant": true,
+   "disc": -0.11330677095855324,
+   "disc_n": -0.11330677095855324,
+   "env": [
+    35000.0,
+    0.8,
+    0.0
+   ],
+   "group": "ANCHOR",
+   "gs_rho": 0.06183462316196399,
+   "id": "ANCHOR_CRUISE",
+   "kappaV": 4.4450254404201335,
+   "kappaV_raw": 4.51310138656849,
+   "label": "NASA cruise anchor (35k ft, M0.8)",
+   "lam": [
+    [
+     -1.4007147961526853,
+     0.16830535564752036
+    ],
+    [
+     -1.4007147961526853,
+     -0.16830535564752036
+    ]
+   ],
+   "own_vs_numpy_eig": 1.5861509709301968e-16,
+   "power": 1.0,
+   "ref_method": "central difference + Richardson (2 levels), relative step 1e-05 and 5e-06",
+   "ref_rel_diff_A": 2.620203700934592e-08,
+   "ref_rel_diff_B": 7.091142229076244e-09,
+   "stable": true,
+   "steady_resnorm": 1.2757901940221261e-14,
+   "tau_fast": 0.713921208476329,
+   "tau_slow": 0.713921208476329,
+   "tr": -2.8014295923053707,
+   "x0": [
+    6773.544900312671,
+    20850.747328245416
+   ],
+   "z0": [
+    815.3610505215979,
+    4.098700879282541,
+    1.980655346815505,
+    1.997047327159705,
+    23.98400908719168,
+    2.195518069977949,
+    11.149323674004762
+   ]
+  },
+  {
+   "A": [
+    [
+     -3.493950595077103,
+     1.6558165630646726
+    ],
+    [
+     1.0090989121273704,
+     -4.927795577747259
+    ]
+   ],
+   "A_n": [
+    [
+     -3.4939505950771026,
+     5.882906750612644
+    ],
+    [
+     0.2840233176052021,
+     -4.927795577747259
+    ]
+   ],
+   "B": [
+    3296.923272184361,
+    6633.4857941682485
+   ],
+   "BPR": 27.552285319892963,
+   "B_n": [
+    0.7500926431297068,
+    0.4247839776143893
+   ],
+   "F0_rel": 1.0470248817549883e-14,
+   "Fnet": 28583.572008895102,
+   "N_fan": 1960.7101758522292,
+   "Nc_fan": 1911.58638066,
+   "Ps3": 501.843145228628,
+   "SM_fan": 9.29361345412839,
+   "SM_hpc": 23.350577914321793,
+   "SM_lpc": 58.841057826850005,
+   "T4": 3183.1924229920114,
+   "TSFC": 0.17416751795587715,
+   "VAFN": 6314.82,
+   "VBV": 0.0,
+   "V_n": [
+    [
+     0.9917324419748237,
+     0.936905961891366
+    ],
+    [
+     0.12832288780515042,
+     -0.34958149060328464
+    ]
+   ],
+   "V_raw": [
+    [
+     0.9085884953473942,
+     -0.6022157598715945
+    ],
+    [
+     0.41769240611047526,
+     0.7983333755783221
+    ]
+   ],
+   "W_in": 1722.35172171187,
+   "Wf": 1.3828693864173183,
+   "complex_pair": false,
+   "det": 15.546591598817308,
+   "diag_dominant": true,
+   "disc": 8.739442204212548,
+   "disc_n": 8.73944220421255,
+   "env": [
+    0.0,
+    0.0,
+    27.0
+   ],
+   "group": "ANCHOR",
+   "gs_rho": 0.09704574923143466,
+   "id": "ANCHOR_TAKEOFF",
+   "kappaV": 4.035615681716778,
+   "kappaV_raw": 1.2424113682201765,
+   "label": "NASA max-thrust anchor (SLS, +27 F)",
+   "lam": [
+    [
+     -2.732745706565255,
+     0.0
+    ],
+    [
+     -5.689000466259106,
+     0.0
+    ]
+   ],
+   "own_vs_numpy_eig": 7.806102539170306e-17,
+   "power": 1.0,
+   "ref_method": "central difference + Richardson (2 levels), relative step 1e-05 and 5e-06",
+   "ref_rel_diff_A": 1.098393617252925e-09,
+   "ref_rel_diff_B": 4.128851338330391e-09,
+   "stable": true,
+   "steady_resnorm": 1.0470248817549883e-14,
+   "tau_fast": 0.17577780243311636,
+   "tau_slow": 0.3659323286457137,
+   "tr": -8.421746172824362,
+   "x0": [
+    6078.201545141911,
+    21595.081060982808
+   ],
+   "z0": [
+    1722.35172171187,
+    4.158314048662802,
+    2.009533542239595,
+    1.742311874174112,
+    27.552285319892963,
+    1.8615739862770648,
+    7.163519182405798
+   ]
+  }
+ ],
+ "verdicts": {
+  "H1_slower_at_low_power": {
+   "idle_branch_sensitivity": {
+    "SLS": {
+     "ratio_idle_over_max_other_branch": 6.16716702298312,
+     "tau_slow_idle_other_branch": 2.2070998899753125
+    }
+   },
+   "numbers": {
+    "CRUISE": {
+     "ratio_idle_over_max": 4.18326155034772,
+     "spearman_power_vs_tau_fast": -0.4285714285714286,
+     "spearman_power_vs_tau_slow": -0.9761904761904763,
+     "tau_fast_idle": 0.8388001047694377,
+     "tau_fast_max": 0.7159859194450939,
+     "tau_slow_idle": 2.9951563674050212,
+     "tau_slow_max": 0.7159859194450939
+    },
+    "SLS": {
+     "ratio_idle_over_max": 2.246539487008533,
+     "spearman_power_vs_tau_fast": -0.9515151515151514,
+     "spearman_power_vs_tau_slow": -0.9999999999999999,
+     "tau_fast_idle": 0.3293603317016725,
+     "tau_fast_max": 0.16972604283324116,
+     "tau_slow_idle": 0.8039894227160611,
+     "tau_slow_max": 0.3578790523671785
+    }
+   },
+   "rule": "supported if, in BOTH the SLS and the cruise sweep, Spearman rank correlation(power, tau_slow) < -0.7 AND tau_slow(idle)/tau_slow(max) > 1.5; not supported if the ratio < 1 in both; otherwise mixed",
+   "verdict": "supported"
+  }
+ }
+}

@@ -1,0 +1,2740 @@
+{
+ "E_norm": 0.001,
+ "checks": [
+  {
+   "limit": 1.0,
+   "name": "SLS_00 seed 20261114 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.512393346857121
+  },
+  {
+   "limit": 1e-10,
+   "name": "SLS_00 seed 20261114 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 8.881784197001252e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "SLS_00 seed 20261115 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.512303077039656
+  },
+  {
+   "limit": 1e-10,
+   "name": "SLS_00 seed 20261115 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 4.440892098500626e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "SLS_00 seed 20261116 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5123942003580396
+  },
+  {
+   "limit": 1e-10,
+   "name": "SLS_00 seed 20261116 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 6.661338147750939e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "SLS_01 seed 20261114 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5113876920748293
+  },
+  {
+   "limit": 1e-10,
+   "name": "SLS_01 seed 20261114 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 8.881784197001252e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "SLS_01 seed 20261115 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5113532989033748
+  },
+  {
+   "limit": 1e-10,
+   "name": "SLS_01 seed 20261115 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 8.881784197001252e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "SLS_01 seed 20261116 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5114013109255022
+  },
+  {
+   "limit": 1e-10,
+   "name": "SLS_01 seed 20261116 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 8.881784197001252e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "SLS_02 seed 20261114 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5119090362234204
+  },
+  {
+   "limit": 1e-10,
+   "name": "SLS_02 seed 20261114 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 8.881784197001252e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "SLS_02 seed 20261115 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5117878383428076
+  },
+  {
+   "limit": 1e-10,
+   "name": "SLS_02 seed 20261115 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 8.881784197001252e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "SLS_02 seed 20261116 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5119956547476042
+  },
+  {
+   "limit": 1e-10,
+   "name": "SLS_02 seed 20261116 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 8.881784197001252e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "SLS_03 seed 20261114 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5133863296120954
+  },
+  {
+   "limit": 1e-10,
+   "name": "SLS_03 seed 20261114 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 8.881784197001252e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "SLS_03 seed 20261115 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5134266236416131
+  },
+  {
+   "limit": 1e-10,
+   "name": "SLS_03 seed 20261115 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 8.881784197001252e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "SLS_03 seed 20261116 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5134062454373173
+  },
+  {
+   "limit": 1e-10,
+   "name": "SLS_03 seed 20261116 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 8.881784197001252e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "SLS_04 seed 20261114 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5171964731875396
+  },
+  {
+   "limit": 1e-10,
+   "name": "SLS_04 seed 20261114 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 8.881784197001252e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "SLS_04 seed 20261115 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5172154061358107
+  },
+  {
+   "limit": 1e-10,
+   "name": "SLS_04 seed 20261115 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 8.881784197001252e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "SLS_04 seed 20261116 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5170359569943064
+  },
+  {
+   "limit": 1e-10,
+   "name": "SLS_04 seed 20261116 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 8.881784197001252e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "SLS_05 seed 20261114 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5240549734434783
+  },
+  {
+   "limit": 1e-10,
+   "name": "SLS_05 seed 20261114 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 8.881784197001252e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "SLS_05 seed 20261115 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5240639293659406
+  },
+  {
+   "limit": 1e-10,
+   "name": "SLS_05 seed 20261115 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 8.881784197001252e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "SLS_05 seed 20261116 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5240652062657423
+  },
+  {
+   "limit": 1e-10,
+   "name": "SLS_05 seed 20261116 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 8.881784197001252e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "SLS_06 seed 20261114 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5296225574185307
+  },
+  {
+   "limit": 1e-10,
+   "name": "SLS_06 seed 20261114 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 8.881784197001252e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "SLS_06 seed 20261115 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5295668840791393
+  },
+  {
+   "limit": 1e-10,
+   "name": "SLS_06 seed 20261115 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 8.881784197001252e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "SLS_06 seed 20261116 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5296474488249413
+  },
+  {
+   "limit": 1e-10,
+   "name": "SLS_06 seed 20261116 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 8.881784197001252e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "SLS_07 seed 20261114 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5324456311218545
+  },
+  {
+   "limit": 1e-10,
+   "name": "SLS_07 seed 20261114 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 8.881784197001252e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "SLS_07 seed 20261115 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5324290668064176
+  },
+  {
+   "limit": 1e-10,
+   "name": "SLS_07 seed 20261115 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 8.881784197001252e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "SLS_07 seed 20261116 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.532432454742371
+  },
+  {
+   "limit": 1e-10,
+   "name": "SLS_07 seed 20261116 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 8.881784197001252e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "SLS_08 seed 20261114 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5290082147184841
+  },
+  {
+   "limit": 1e-10,
+   "name": "SLS_08 seed 20261114 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 8.881784197001252e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "SLS_08 seed 20261115 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5289876228191883
+  },
+  {
+   "limit": 1e-10,
+   "name": "SLS_08 seed 20261115 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 8.881784197001252e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "SLS_08 seed 20261116 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5290219045522325
+  },
+  {
+   "limit": 1e-10,
+   "name": "SLS_08 seed 20261116 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 8.881784197001252e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "SLS_09 seed 20261114 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5317998611691116
+  },
+  {
+   "limit": 1e-10,
+   "name": "SLS_09 seed 20261114 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 1.7763568394002505e-15
+  },
+  {
+   "limit": 1.0,
+   "name": "SLS_09 seed 20261115 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5318611772304764
+  },
+  {
+   "limit": 1e-10,
+   "name": "SLS_09 seed 20261115 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 1.7763568394002505e-15
+  },
+  {
+   "limit": 1.0,
+   "name": "SLS_09 seed 20261116 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5318143953770037
+  },
+  {
+   "limit": 1e-10,
+   "name": "SLS_09 seed 20261116 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 1.7763568394002505e-15
+  },
+  {
+   "limit": 1.0,
+   "name": "CRUISE_00 seed 20261114 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.530238638311031
+  },
+  {
+   "limit": 1e-10,
+   "name": "CRUISE_00 seed 20261114 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 2.220446049250313e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "CRUISE_00 seed 20261115 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.530253909181531
+  },
+  {
+   "limit": 1e-10,
+   "name": "CRUISE_00 seed 20261115 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 2.220446049250313e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "CRUISE_00 seed 20261116 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5302551364954993
+  },
+  {
+   "limit": 1e-10,
+   "name": "CRUISE_00 seed 20261116 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 2.220446049250313e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "CRUISE_01 seed 20261114 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5185573912683014
+  },
+  {
+   "limit": 1e-10,
+   "name": "CRUISE_01 seed 20261114 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 4.440892098500626e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "CRUISE_01 seed 20261115 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5185482167253624
+  },
+  {
+   "limit": 1e-10,
+   "name": "CRUISE_01 seed 20261115 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 4.440892098500626e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "CRUISE_01 seed 20261116 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5185644195800758
+  },
+  {
+   "limit": 1e-10,
+   "name": "CRUISE_01 seed 20261116 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 4.440892098500626e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "CRUISE_02 seed 20261114 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5218552246036946
+  },
+  {
+   "limit": 1e-10,
+   "name": "CRUISE_02 seed 20261114 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 4.440892098500626e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "CRUISE_02 seed 20261115 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5218530930074101
+  },
+  {
+   "limit": 1e-10,
+   "name": "CRUISE_02 seed 20261115 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 4.440892098500626e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "CRUISE_02 seed 20261116 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5217829469397114
+  },
+  {
+   "limit": 1e-10,
+   "name": "CRUISE_02 seed 20261116 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 4.440892098500626e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "CRUISE_03 seed 20261114 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5273204273443591
+  },
+  {
+   "limit": 1e-10,
+   "name": "CRUISE_03 seed 20261114 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 8.881784197001252e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "CRUISE_03 seed 20261115 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5273139187361036
+  },
+  {
+   "limit": 1e-10,
+   "name": "CRUISE_03 seed 20261115 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 8.881784197001252e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "CRUISE_03 seed 20261116 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5273025307285911
+  },
+  {
+   "limit": 1e-10,
+   "name": "CRUISE_03 seed 20261116 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 8.881784197001252e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "CRUISE_04 seed 20261114 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.540354318904169
+  },
+  {
+   "limit": 1e-10,
+   "name": "CRUISE_04 seed 20261114 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 6.661338147750939e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "CRUISE_04 seed 20261115 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.540402564469744
+  },
+  {
+   "limit": 1e-10,
+   "name": "CRUISE_04 seed 20261115 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 4.440892098500626e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "CRUISE_04 seed 20261116 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5403861339729307
+  },
+  {
+   "limit": 1e-10,
+   "name": "CRUISE_04 seed 20261116 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 4.440892098500626e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "CRUISE_05 seed 20261114 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5567579610861313
+  },
+  {
+   "limit": 1e-10,
+   "name": "CRUISE_05 seed 20261114 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 8.881784197001252e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "CRUISE_05 seed 20261115 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.556879265271274
+  },
+  {
+   "limit": 1e-10,
+   "name": "CRUISE_05 seed 20261115 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 8.881784197001252e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "CRUISE_05 seed 20261116 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5568762300024857
+  },
+  {
+   "limit": 1e-10,
+   "name": "CRUISE_05 seed 20261116 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 8.881784197001252e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "CRUISE_06 seed 20261114 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5372068668385339
+  },
+  {
+   "limit": 1e-10,
+   "name": "CRUISE_06 seed 20261114 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 6.661338147750939e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "CRUISE_06 seed 20261115 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.537162040796568
+  },
+  {
+   "limit": 1e-10,
+   "name": "CRUISE_06 seed 20261115 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 4.440892098500626e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "CRUISE_06 seed 20261116 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5371765050237176
+  },
+  {
+   "limit": 1e-10,
+   "name": "CRUISE_06 seed 20261116 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 4.440892098500626e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "CRUISE_07 seed 20261114 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5222459327313382
+  },
+  {
+   "limit": 1e-10,
+   "name": "CRUISE_07 seed 20261114 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 5.186823193170653e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "CRUISE_07 seed 20261115 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5191291216689758
+  },
+  {
+   "limit": 1e-10,
+   "name": "CRUISE_07 seed 20261115 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 4.531965080989409e-16
+  },
+  {
+   "limit": 1.0,
+   "name": "CRUISE_07 seed 20261116 Bauer-Fike bound holds (worst shift / bound)",
+   "pass": true,
+   "value": 0.5229361423338402
+  },
+  {
+   "limit": 1e-10,
+   "name": "CRUISE_07 seed 20261116 own batch eigenvalues vs numpy (abs)",
+   "pass": true,
+   "value": 6.379445582904708e-16
+  }
+ ],
+ "cruise_id": "CRUISE_07",
+ "fast": false,
+ "form": "normalized states: A_n = D^-1 A D, D = diag(x0)",
+ "idle_id": "SLS_00",
+ "idle_over_cruise_worst_shift": {
+  "20261114": 1.4066647308255167,
+  "20261115": 1.414860932921799,
+  "20261116": 1.4048104512090036
+ },
+ "n_mc": 20000,
+ "points": [
+  {
+   "A_n": [
+    [
+     -2.7447021180309896,
+     5.842846926088881
+    ],
+    [
+     0.07487668941301354,
+     -1.5352836834100696
+    ]
+   ],
+   "complex_pair": false,
+   "group": "SLS",
+   "id": "SLS_00",
+   "kappaV": 6.587857317121578,
+   "kappaV_raw": 1.296375208842515,
+   "label": "SLS idle (Nc_fan 892 rpm)",
+   "lam": [
+    [
+     -1.2437974577100406,
+     0.0
+    ],
+    [
+     -3.036188343731019,
+     0.0
+    ]
+   ],
+   "mc": {
+    "20261114": {
+     "bound": 0.006587857317121579,
+     "flip_fraction": 0.0,
+     "median": 0.0017708321547357242,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.003347759962129717,
+     "worst": 0.0033755742593370996,
+     "worst_over_bound": 0.512393346857121
+    },
+    "20261115": {
+     "bound": 0.006587857317121579,
+     "flip_fraction": 0.0,
+     "median": 0.0017692453112078121,
+     "own_vs_numpy": 4.440892098500626e-16,
+     "p99": 0.00334527973136844,
+     "worst": 0.003374979574659598,
+     "worst_over_bound": 0.512303077039656
+    },
+    "20261116": {
+     "bound": 0.006587857317121579,
+     "flip_fraction": 0.0,
+     "median": 0.001762347647912721,
+     "own_vs_numpy": 6.661338147750939e-16,
+     "p99": 0.0033489111840542575,
+     "worst": 0.0033755798820793714,
+     "worst_over_bound": 0.5123942003580396
+    }
+   },
+   "power": 0.14849061266547053,
+   "scale_sweep": {
+    "0.0001": {
+     "bound": 0.0006587857317121578,
+     "flip_fraction": 0.0,
+     "median": 0.0001740215620473773,
+     "own_vs_numpy": 4.440892098500626e-16,
+     "p99": 0.00033577608203021246,
+     "worst": 0.00033702840219973496,
+     "worst_over_bound": 0.5115903183328084
+    },
+    "0.001": {
+     "bound": 0.006587857317121579,
+     "flip_fraction": 0.0,
+     "median": 0.0017410997270130846,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.003353234070709439,
+     "worst": 0.0033754918646895504,
+     "worst_over_bound": 0.5123808398091412
+    },
+    "0.01": {
+     "bound": 0.06587857317121579,
+     "flip_fraction": 0.0,
+     "median": 0.01744290774747581,
+     "own_vs_numpy": 4.440892098500626e-16,
+     "p99": 0.03390192913815891,
+     "worst": 0.03429492608450868,
+     "worst_over_bound": 0.5205778515478399
+    },
+    "0.1": {
+     "bound": 0.6587857317121579,
+     "flip_fraction": 0.0,
+     "median": 0.17427726114095865,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.4286902787133674,
+     "worst": 0.4386024636427175,
+     "worst_over_bound": 0.6657740787779467
+    },
+    "1e-05": {
+     "bound": 6.58785731712158e-05,
+     "flip_fraction": 0.0,
+     "median": 1.740127355054355e-05,
+     "own_vs_numpy": 4.440892098500626e-16,
+     "p99": 3.358270942683372e-05,
+     "worst": 3.369765073824027e-05,
+     "worst_over_bound": 0.5115115448942923
+    }
+   },
+   "tau_fast": 0.3293603317016725,
+   "tau_slow": 0.8039894227160611
+  },
+  {
+   "A_n": [
+    [
+     -2.6335960785641515,
+     6.8747325866498485
+    ],
+    [
+     0.13416863925924008,
+     -2.058929240910545
+    ]
+   ],
+   "complex_pair": false,
+   "group": "SLS",
+   "id": "SLS_01",
+   "kappaV": 6.86956583346894,
+   "kappaV_raw": 1.2429679571014993,
+   "label": "SLS part power 1 (Nc_fan 1005 rpm)",
+   "lam": [
+    [
+     -1.343798690311681,
+     0.0
+    ],
+    [
+     -3.348726629163016,
+     0.0
+    ]
+   ],
+   "mc": {
+    "20261114": {
+     "bound": 0.00686956583346894,
+     "flip_fraction": 0.0,
+     "median": 0.0018198436066790835,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.00348497436554829,
+     "worst": 0.0035130114171337823,
+     "worst_over_bound": 0.5113876920748293
+    },
+    "20261115": {
+     "bound": 0.00686956583346894,
+     "flip_fraction": 0.0,
+     "median": 0.0018331848027348663,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.0034830208921135353,
+     "worst": 0.0035127751509782534,
+     "worst_over_bound": 0.5113532989033748
+    },
+    "20261116": {
+     "bound": 0.00686956583346894,
+     "flip_fraction": 0.0,
+     "median": 0.0018214323028332702,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.0034831704430587206,
+     "worst": 0.0035131049727250563,
+     "worst_over_bound": 0.5114013109255022
+    }
+   },
+   "power": 0.2337703122202735,
+   "scale_sweep": {
+    "0.0001": {
+     "bound": 0.000686956583346894,
+     "flip_fraction": 0.0,
+     "median": 0.0001779119787901351,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.0003491524183187655,
+     "worst": 0.00035066640125891446,
+     "worst_over_bound": 0.5104637028885386
+    },
+    "0.001": {
+     "bound": 0.00686956583346894,
+     "flip_fraction": 0.0,
+     "median": 0.001779120393279321,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.003493075441392155,
+     "worst": 0.0035114808408207576,
+     "worst_over_bound": 0.5111648866821554
+    },
+    "0.01": {
+     "bound": 0.0686956583346894,
+     "flip_fraction": 0.0,
+     "median": 0.01778601058201268,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.03524457408452023,
+     "worst": 0.03564526364773535,
+     "worst_over_bound": 0.5188867027675821
+    },
+    "0.1": {
+     "bound": 0.686956583346894,
+     "flip_fraction": 0.0,
+     "median": 0.17885324010287718,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.43629279197387927,
+     "worst": 0.4434599993660773,
+     "worst_over_bound": 0.6455429791581782
+    },
+    "1e-05": {
+     "bound": 6.869565833468941e-05,
+     "flip_fraction": 0.0,
+     "median": 1.7791198808625452e-05,
+     "own_vs_numpy": 6.661338147750939e-16,
+     "p99": 3.491141745804116e-05,
+     "worst": 3.507170331551457e-05,
+     "worst_over_bound": 0.5105374075409993
+    }
+   },
+   "tau_fast": 0.2986209717124449,
+   "tau_slow": 0.7441590821673295
+  },
+  {
+   "A_n": [
+    [
+     -2.57050125168884,
+     6.376746988309431
+    ],
+    [
+     0.13626129318259086,
+     -2.1706606027597335
+    ]
+   ],
+   "complex_pair": false,
+   "group": "SLS",
+   "id": "SLS_02",
+   "kappaV": 6.695225219602382,
+   "kappaV_raw": 1.2912174563341374,
+   "label": "SLS part power 2 (Nc_fan 1118 rpm)",
+   "lam": [
+    [
+     -1.4172331800411053,
+     0.0
+    ],
+    [
+     -3.3239286744074685,
+     0.0
+    ]
+   ],
+   "mc": {
+    "20261114": {
+     "bound": 0.006695225219602382,
+     "flip_fraction": 0.0,
+     "median": 0.0017840252974533621,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.003400223981315529,
+     "worst": 0.003427346289465394,
+     "worst_over_bound": 0.5119090362234204
+    },
+    "20261115": {
+     "bound": 0.006695225219602382,
+     "flip_fraction": 0.0,
+     "median": 0.0017964755293347068,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.00339852805382707,
+     "worst": 0.003426534842358553,
+     "worst_over_bound": 0.5117878383428076
+    },
+    "20261116": {
+     "bound": 0.006695225219602382,
+     "flip_fraction": 0.0,
+     "median": 0.0017852269258908926,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.0033980430068477775,
+     "worst": 0.003427926219992994,
+     "worst_over_bound": 0.5119956547476042
+    }
+   },
+   "power": 0.31059894023997914,
+   "scale_sweep": {
+    "0.0001": {
+     "bound": 0.0006695225219602382,
+     "flip_fraction": 0.0,
+     "median": 0.00017370439694008866,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.0003406788560472318,
+     "worst": 0.00034217080197818106,
+     "worst_over_bound": 0.5110669032855955
+    },
+    "0.001": {
+     "bound": 0.006695225219602382,
+     "flip_fraction": 0.0,
+     "median": 0.0017374971568598907,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.0034072553043706442,
+     "worst": 0.0034240132148088964,
+     "worst_over_bound": 0.5114112076146473
+    },
+    "0.01": {
+     "bound": 0.06695225219602383,
+     "flip_fraction": 0.0,
+     "median": 0.01740959518977747,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.03441879045911364,
+     "worst": 0.034769346904634624,
+     "worst_over_bound": 0.5193155683969585
+    },
+    "0.1": {
+     "bound": 0.6695225219602383,
+     "flip_fraction": 0.0,
+     "median": 0.17544487717574342,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.429999196142143,
+     "worst": 0.4368238776364617,
+     "worst_over_bound": 0.6524409012523164
+    },
+    "1e-05": {
+     "bound": 6.695225219602382e-05,
+     "flip_fraction": 0.0,
+     "median": 1.736954786990541e-05,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 3.4063082533823955e-05,
+     "worst": 3.422214218917752e-05,
+     "worst_over_bound": 0.5111425092763334
+    }
+   },
+   "tau_fast": 0.30084881414558706,
+   "tau_slow": 0.7056001892158608
+  },
+  {
+   "A_n": [
+    [
+     -2.5347357408876037,
+     6.402233253542766
+    ],
+    [
+     0.1629507751222681,
+     -2.4915943014924804
+    ]
+   ],
+   "complex_pair": false,
+   "group": "SLS",
+   "id": "SLS_03",
+   "kappaV": 6.266795330488088,
+   "kappaV_raw": 1.278004415460088,
+   "label": "SLS part power 3 (Nc_fan 1232 rpm)",
+   "lam": [
+    [
+     -1.491541721178426,
+     0.0
+    ],
+    [
+     -3.534788321201658,
+     0.0
+    ]
+   ],
+   "mc": {
+    "20261114": {
+     "bound": 0.006266795330488088,
+     "flip_fraction": 0.0,
+     "median": 0.0017002770481276963,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.0031923856536740076,
+     "worst": 0.003217287053149498,
+     "worst_over_bound": 0.5133863296120954
+    },
+    "20261115": {
+     "bound": 0.006266795330488088,
+     "flip_fraction": 0.0,
+     "median": 0.0017013040633497845,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.0031921377194386435,
+     "worst": 0.0032175395675855256,
+     "worst_over_bound": 0.5134266236416131
+    },
+    "20261116": {
+     "bound": 0.006266795330488088,
+     "flip_fraction": 0.0,
+     "median": 0.001695710163882591,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.0031896058598331156,
+     "worst": 0.0032174118615500014,
+     "worst_over_bound": 0.5134062454373173
+    }
+   },
+   "power": 0.38956332354668727,
+   "scale_sweep": {
+    "0.0001": {
+     "bound": 0.0006266795330488088,
+     "flip_fraction": 0.0,
+     "median": 0.00016376033375509191,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.000319736855734285,
+     "worst": 0.00032123512955806177,
+     "worst_over_bound": 0.5125987248941198
+    },
+    "0.001": {
+     "bound": 0.006266795330488088,
+     "flip_fraction": 0.0,
+     "median": 0.0016370963978847852,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.0031992236786868534,
+     "worst": 0.0032164103071838923,
+     "worst_over_bound": 0.5132464262134093
+    },
+    "0.01": {
+     "bound": 0.06266795330488088,
+     "flip_fraction": 0.0,
+     "median": 0.016413367501199594,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.03229921801147776,
+     "worst": 0.03258229326627182,
+     "worst_over_bound": 0.5199195369882003
+    },
+    "0.1": {
+     "bound": 0.6266795330488089,
+     "flip_fraction": 0.0,
+     "median": 0.165804815597276,
+     "own_vs_numpy": 1.1102230246251565e-15,
+     "p99": 0.38680517255117886,
+     "worst": 0.3913888414131561,
+     "worst_over_bound": 0.6245438390321147
+    },
+    "1e-05": {
+     "bound": 6.266795330488088e-05,
+     "flip_fraction": 0.0,
+     "median": 1.637605086823868e-05,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 3.19696243014822e-05,
+     "worst": 3.2119465777746825e-05,
+     "worst_over_bound": 0.5125341435914615
+    }
+   },
+   "tau_fast": 0.28290237183426253,
+   "tau_slow": 0.6704472196794653
+  },
+  {
+   "A_n": [
+    [
+     -2.700049943520447,
+     6.505749067293241
+    ],
+    [
+     0.21480692760564654,
+     -2.949033571280842
+    ]
+   ],
+   "complex_pair": false,
+   "group": "SLS",
+   "id": "SLS_04",
+   "kappaV": 5.474991440769126,
+   "kappaV_raw": 1.1972463945499718,
+   "label": "SLS part power 4 (Nc_fan 1345 rpm)",
+   "lam": [
+    [
+     -1.6358541699152938,
+     0.0
+    ],
+    [
+     -4.013229344885995,
+     0.0
+    ]
+   ],
+   "mc": {
+    "20261114": {
+     "bound": 0.005474991440769126,
+     "flip_fraction": 0.0,
+     "median": 0.0015270603607768773,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.0028106302555050465,
+     "worst": 0.002831646263897758,
+     "worst_over_bound": 0.5171964731875396
+    },
+    "20261115": {
+     "bound": 0.005474991440769126,
+     "flip_fraction": 0.0,
+     "median": 0.001535598154488338,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.002810336500089154,
+     "worst": 0.002831749921627491,
+     "worst_over_bound": 0.5172154061358107
+    },
+    "20261116": {
+     "bound": 0.005474991440769126,
+     "flip_fraction": 0.0,
+     "median": 0.0015315672433278138,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.0028075844182630606,
+     "worst": 0.0028307674391137017,
+     "worst_over_bound": 0.5170359569943064
+    }
+   },
+   "power": 0.4694992734522876,
+   "scale_sweep": {
+    "0.0001": {
+     "bound": 0.0005474991440769126,
+     "flip_fraction": 0.0,
+     "median": 0.00014898516952133178,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.0002811460348824446,
+     "worst": 0.00028289873972098256,
+     "worst_over_bound": 0.5167108346771059
+    },
+    "0.001": {
+     "bound": 0.005474991440769126,
+     "flip_fraction": 0.0,
+     "median": 0.0014902187557429558,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.0028140487966411866,
+     "worst": 0.002831646263897758,
+     "worst_over_bound": 0.5171964731875396
+    },
+    "0.01": {
+     "bound": 0.054749914407691266,
+     "flip_fraction": 0.0,
+     "median": 0.01492433785678493,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.028291416247888848,
+     "worst": 0.028588694805887993,
+     "worst_over_bound": 0.5221687579820555
+    },
+    "0.1": {
+     "bound": 0.5474991440769127,
+     "flip_fraction": 0.0,
+     "median": 0.14989225257543537,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.3186398522252679,
+     "worst": 0.3221858459853093,
+     "worst_over_bound": 0.5884682185732305
+    },
+    "1e-05": {
+     "bound": 5.474991440769127e-05,
+     "flip_fraction": 0.0,
+     "median": 1.4898150237252494e-05,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 2.811736463383285e-05,
+     "worst": 2.828722126824168e-05,
+     "worst_over_bound": 0.5166623833893682
+    }
+   },
+   "tau_fast": 0.24917589154835787,
+   "tau_slow": 0.6113014340708506
+  },
+  {
+   "A_n": [
+    [
+     -3.0176551377849914,
+     6.707005538481054
+    ],
+    [
+     0.3073086915656338,
+     -3.580667990106246
+    ]
+   ],
+   "complex_pair": false,
+   "group": "SLS",
+   "id": "SLS_05",
+   "kappaV": 4.592131463054491,
+   "kappaV_raw": 1.078169928582089,
+   "label": "SLS part power 5 (Nc_fan 1458 rpm)",
+   "lam": [
+    [
+     -1.8361622596656062,
+     0.0
+    ],
+    [
+     -4.762160868225632,
+     0.0
+    ]
+   ],
+   "mc": {
+    "20261114": {
+     "bound": 0.004592131463054491,
+     "flip_fraction": 0.0,
+     "median": 0.0013395043932090678,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.0023880510332483433,
+     "worst": 0.002406529331919982,
+     "worst_over_bound": 0.5240549734434783
+    },
+    "20261115": {
+     "bound": 0.004592131463054491,
+     "flip_fraction": 0.0,
+     "median": 0.001345730037385806,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.002387203131024602,
+     "worst": 0.0024065704586933023,
+     "worst_over_bound": 0.5240639293659406
+    },
+    "20261116": {
+     "bound": 0.004592131463054491,
+     "flip_fraction": 0.0,
+     "median": 0.0013519658832681358,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.0023864045069053597,
+     "worst": 0.0024065763223850567,
+     "worst_over_bound": 0.5240652062657423
+    }
+   },
+   "power": 0.5580058382951426,
+   "scale_sweep": {
+    "0.0001": {
+     "bound": 0.00045921314630544913,
+     "flip_fraction": 0.0,
+     "median": 0.00013206793165743136,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.00023856283225891727,
+     "worst": 0.0002404708637182562,
+     "worst_over_bound": 0.5236584920378241
+    },
+    "0.001": {
+     "bound": 0.004592131463054491,
+     "flip_fraction": 0.0,
+     "median": 0.0013205906437034898,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.002385484496147479,
+     "worst": 0.002406195187581339,
+     "worst_over_bound": 0.5239822089023646
+    },
+    "0.01": {
+     "bound": 0.04592131463054491,
+     "flip_fraction": 0.0,
+     "median": 0.013219851497791812,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.023905277119004566,
+     "worst": 0.0242129584705304,
+     "worst_over_bound": 0.5272705858996677
+    },
+    "0.1": {
+     "bound": 0.4592131463054491,
+     "flip_fraction": 0.0,
+     "median": 0.13226575520831285,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.25677546645961513,
+     "worst": 0.26016302785018164,
+     "worst_over_bound": 0.5665408970611922
+    },
+    "1e-05": {
+     "bound": 4.5921314630544914e-05,
+     "flip_fraction": 0.0,
+     "median": 1.3206881975147411e-05,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 2.385772250143692e-05,
+     "worst": 2.4045602127875654e-05,
+     "worst_over_bound": 0.523626170577476
+    }
+   },
+   "tau_fast": 0.2099887063186501,
+   "tau_slow": 0.5446141781511813
+  },
+  {
+   "A_n": [
+    [
+     -3.1895435572896313,
+     6.832219077753278
+    ],
+    [
+     0.3689742872447945,
+     -4.191238165272057
+    ]
+   ],
+   "complex_pair": false,
+   "group": "SLS",
+   "id": "SLS_06",
+   "kappaV": 4.124601157438217,
+   "kappaV_raw": 1.0485043576783297,
+   "label": "SLS part power 6 (Nc_fan 1572 rpm)",
+   "lam": [
+    [
+     -2.025530150461597,
+     0.0
+    ],
+    [
+     -5.355251572100091,
+     0.0
+    ]
+   ],
+   "mc": {
+    "20261114": {
+     "bound": 0.004124601157438217,
+     "flip_fraction": 0.0,
+     "median": 0.0012412013687688184,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.0021672809467610764,
+     "worst": 0.0021844818133338606,
+     "worst_over_bound": 0.5296225574185307
+    },
+    "20261115": {
+     "bound": 0.004124601157438217,
+     "flip_fraction": 0.0,
+     "median": 0.0012480977777109548,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.002166768205661764,
+     "worst": 0.0021842521830137684,
+     "worst_over_bound": 0.5295668840791393
+    },
+    "20261116": {
+     "bound": 0.004124601157438217,
+     "flip_fraction": 0.0,
+     "median": 0.0012511670878290193,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.0021678599520933294,
+     "worst": 0.002184584480457552,
+     "worst_over_bound": 0.5296474488249413
+    }
+   },
+   "power": 0.6550624191686498,
+   "scale_sweep": {
+    "0.0001": {
+     "bound": 0.00041246011574382177,
+     "flip_fraction": 0.0,
+     "median": 0.0001238233929548027,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.00021710320413386163,
+     "worst": 0.0002181309574149637,
+     "worst_over_bound": 0.5288534553737178
+    },
+    "0.001": {
+     "bound": 0.004124601157438217,
+     "flip_fraction": 0.0,
+     "median": 0.0012383379842022535,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.0021708911609752855,
+     "worst": 0.0021809578389824225,
+     "worst_over_bound": 0.5287681779968785
+    },
+    "0.01": {
+     "bound": 0.04124601157438217,
+     "flip_fraction": 0.0,
+     "median": 0.01238501997067143,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.0217032906138971,
+     "worst": 0.0219181969489064,
+     "worst_over_bound": 0.5314016098109169
+    },
+    "0.1": {
+     "bound": 0.41246011574382174,
+     "flip_fraction": 0.0,
+     "median": 0.1241890294676643,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.22852057965117425,
+     "worst": 0.23142989795581492,
+     "worst_over_bound": 0.5610964287745961
+    },
+    "1e-05": {
+     "bound": 4.124601157438218e-05,
+     "flip_fraction": 0.0,
+     "median": 1.23822352926517e-05,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 2.1709403056013876e-05,
+     "worst": 2.1814106618833762e-05,
+     "worst_over_bound": 0.5288779638606915
+    }
+   },
+   "tau_fast": 0.18673259071708645,
+   "tau_slow": 0.4936979090496928
+  },
+  {
+   "A_n": [
+    [
+     -3.3087907571897315,
+     6.566083589789393
+    ],
+    [
+     0.3705292606989114,
+     -4.557795595367772
+    ]
+   ],
+   "complex_pair": false,
+   "group": "SLS",
+   "id": "SLS_07",
+   "kappaV": 3.941213143831537,
+   "kappaV_raw": 1.0758126613134282,
+   "label": "SLS part power 7 (Nc_fan 1685 rpm)",
+   "lam": [
+    [
+     -2.253135633171571,
+     0.0
+    ],
+    [
+     -5.613450719385932,
+     0.0
+    ]
+   ],
+   "mc": {
+    "20261114": {
+     "bound": 0.003941213143831538,
+     "flip_fraction": 0.0,
+     "median": 0.0012033297903495388,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.0020815590965108832,
+     "worst": 0.0020984817197531314,
+     "worst_over_bound": 0.5324456311218545
+    },
+    "20261115": {
+     "bound": 0.003941213143831538,
+     "flip_fraction": 0.0,
+     "median": 0.0012097906304142647,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.0020808124334377,
+     "worst": 0.0020984164362554125,
+     "worst_over_bound": 0.5324290668064176
+    },
+    "20261116": {
+     "bound": 0.003941213143831538,
+     "flip_fraction": 0.0,
+     "median": 0.0012132463339211697,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.002082852576696279,
+     "worst": 0.0020984297888331227,
+     "worst_over_bound": 0.532432454742371
+    }
+   },
+   "power": 0.7612876847119658,
+   "scale_sweep": {
+    "0.0001": {
+     "bound": 0.0003941213143831537,
+     "flip_fraction": 0.0,
+     "median": 0.00011938148018009187,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.0002082537513592797,
+     "worst": 0.0002095849584193843,
+     "worst_over_bound": 0.5317777820451285
+    },
+    "0.001": {
+     "bound": 0.003941213143831538,
+     "flip_fraction": 0.0,
+     "median": 0.0011937052695538686,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.0020827053693809727,
+     "worst": 0.0020967364375978903,
+     "worst_over_bound": 0.532002802456784
+    },
+    "0.01": {
+     "bound": 0.03941213143831537,
+     "flip_fraction": 0.0,
+     "median": 0.01193648307524775,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.020834855998858703,
+     "worst": 0.021057047141747276,
+     "worst_over_bound": 0.5342783141455831
+    },
+    "0.1": {
+     "bound": 0.39412131438315373,
+     "flip_fraction": 0.0,
+     "median": 0.11947185724932985,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.21862743309128785,
+     "worst": 0.22127147362199295,
+     "worst_over_bound": 0.5614298581346936
+    },
+    "1e-05": {
+     "bound": 3.941213143831537e-05,
+     "flip_fraction": 0.0,
+     "median": 1.1938257640897731e-05,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 2.082635126183341e-05,
+     "worst": 2.0957609971894442e-05,
+     "worst_over_bound": 0.5317553049546577
+    }
+   },
+   "tau_fast": 0.1781435430699554,
+   "tau_slow": 0.44382592209612104
+  },
+  {
+   "A_n": [
+    [
+     -3.321977242126931,
+     5.859425927837257
+    ],
+    [
+     0.28021211222650527,
+     -4.5382775661644095
+    ]
+   ],
+   "complex_pair": false,
+   "group": "SLS",
+   "id": "SLS_08",
+   "kappaV": 4.173206680935455,
+   "kappaV_raw": 1.20754369986208,
+   "label": "SLS part power 8 (Nc_fan 1798 rpm)",
+   "lam": [
+    [
+     -2.511773169394193,
+     0.0
+    ],
+    [
+     -5.348481638897147,
+     0.0
+    ]
+   ],
+   "mc": {
+    "20261114": {
+     "bound": 0.004173206680935455,
+     "flip_fraction": 0.0,
+     "median": 0.0012504934050054928,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.0021900110744630247,
+     "worst": 0.002207660615932916,
+     "worst_over_bound": 0.5290082147184841
+    },
+    "20261115": {
+     "bound": 0.004173206680935455,
+     "flip_fraction": 0.0,
+     "median": 0.0012595143247735585,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.0021898194129887426,
+     "worst": 0.0022075746816812014,
+     "worst_over_bound": 0.5289876228191883
+    },
+    "20261116": {
+     "bound": 0.004173206680935455,
+     "flip_fraction": 0.0,
+     "median": 0.0012624964582574894,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.002190617835704058,
+     "worst": 0.0022077177464385755,
+     "worst_over_bound": 0.5290219045522325
+    }
+   },
+   "power": 0.8759556668470367,
+   "scale_sweep": {
+    "0.0001": {
+     "bound": 0.00041732066809354554,
+     "flip_fraction": 0.0,
+     "median": 0.00012377286365605755,
+     "own_vs_numpy": 1.3322676295501878e-15,
+     "p99": 0.00021900410851451556,
+     "worst": 0.00022035006293119608,
+     "worst_over_bound": 0.5280113825606235
+    },
+    "0.001": {
+     "bound": 0.004173206680935455,
+     "flip_fraction": 0.0,
+     "median": 0.0012375858941990892,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.0021904228649133016,
+     "worst": 0.0022044997677133082,
+     "worst_over_bound": 0.5282507999865353
+    },
+    "0.01": {
+     "bound": 0.041732066809354554,
+     "flip_fraction": 0.0,
+     "median": 0.012381042317126667,
+     "own_vs_numpy": 1.3322676295501878e-15,
+     "p99": 0.02194194332628784,
+     "worst": 0.022175146531964174,
+     "worst_over_bound": 0.5313694774157087
+    },
+    "0.1": {
+     "bound": 0.4173206680935455,
+     "flip_fraction": 0.0,
+     "median": 0.12403024826324915,
+     "own_vs_numpy": 1.3322676295501878e-15,
+     "p99": 0.2336190491817583,
+     "worst": 0.2368552011292877,
+     "worst_over_bound": 0.5675616360227691
+    },
+    "1e-05": {
+     "bound": 4.173206680935456e-05,
+     "flip_fraction": 0.0,
+     "median": 1.2377429164711629e-05,
+     "own_vs_numpy": 1.3322676295501878e-15,
+     "p99": 2.1899212280160896e-05,
+     "worst": 2.2036219168519722e-05,
+     "worst_over_bound": 0.5280404459522272
+    }
+   },
+   "tau_fast": 0.18696895072564917,
+   "tau_slow": 0.39812512219850926
+  },
+  {
+   "A_n": [
+    [
+     -3.596561715416148,
+     6.076265528826437
+    ],
+    [
+     0.303073913984969,
+     -5.089526116057227
+    ]
+   ],
+   "complex_pair": false,
+   "group": "SLS",
+   "id": "SLS_09",
+   "kappaV": 3.9788455812884336,
+   "kappaV_raw": 1.2247984500211655,
+   "label": "SLS max power (Nc_fan 1912 rpm)",
+   "lam": [
+    [
+     -2.7942401025864325,
+     0.0
+    ],
+    [
+     -5.891847728886943,
+     0.0
+    ]
+   ],
+   "mc": {
+    "20261114": {
+     "bound": 0.003978845581288434,
+     "flip_fraction": 0.0,
+     "median": 0.001211965456462405,
+     "own_vs_numpy": 1.7763568394002505e-15,
+     "p99": 0.002098450981461313,
+     "worst": 0.002115949527742522,
+     "worst_over_bound": 0.5317998611691116
+    },
+    "20261115": {
+     "bound": 0.003978845581288434,
+     "flip_fraction": 0.0,
+     "median": 0.0012198001299621453,
+     "own_vs_numpy": 1.7763568394002505e-15,
+     "p99": 0.002098699944873341,
+     "worst": 0.0021161934948823458,
+     "worst_over_bound": 0.5318611772304764
+    },
+    "20261116": {
+     "bound": 0.003978845581288434,
+     "flip_fraction": 0.0,
+     "median": 0.0012220012205572672,
+     "own_vs_numpy": 1.7763568394002505e-15,
+     "p99": 0.002100957578911515,
+     "worst": 0.0021160073571113713,
+     "worst_over_bound": 0.5318143953770037
+    }
+   },
+   "power": 1.0,
+   "scale_sweep": {
+    "0.0001": {
+     "bound": 0.00039788455812884337,
+     "flip_fraction": 0.0,
+     "median": 0.00011999102170401343,
+     "own_vs_numpy": 1.7763568394002505e-15,
+     "p99": 0.00020977949721161959,
+     "worst": 0.00021146172124542062,
+     "worst_over_bound": 0.5314650114592908
+    },
+    "0.001": {
+     "bound": 0.003978845581288434,
+     "flip_fraction": 0.0,
+     "median": 0.0011997759643311845,
+     "own_vs_numpy": 1.7763568394002505e-15,
+     "p99": 0.002098688694645805,
+     "worst": 0.0021138953917416714,
+     "worst_over_bound": 0.5312835968510111
+    },
+    "0.01": {
+     "bound": 0.03978845581288434,
+     "flip_fraction": 0.0,
+     "median": 0.011993531438150296,
+     "own_vs_numpy": 1.7763568394002505e-15,
+     "p99": 0.021015058083680174,
+     "worst": 0.021238257034176478,
+     "worst_over_bound": 0.5337793739484377
+    },
+    "0.1": {
+     "bound": 0.3978845581288434,
+     "flip_fraction": 0.0,
+     "median": 0.11991027623936001,
+     "own_vs_numpy": 1.7763568394002505e-15,
+     "p99": 0.22138935443873461,
+     "worst": 0.22444565511855252,
+     "worst_over_bound": 0.5640974260827492
+    },
+    "1e-05": {
+     "bound": 3.978845581288434e-05,
+     "flip_fraction": 0.0,
+     "median": 1.1999259931672057e-05,
+     "own_vs_numpy": 1.7763568394002505e-15,
+     "p99": 2.0978941613276623e-05,
+     "worst": 2.1147175849556277e-05,
+     "worst_over_bound": 0.531490237997836
+    }
+   },
+   "tau_fast": 0.16972604283324116,
+   "tau_slow": 0.3578790523671785
+  },
+  {
+   "A_n": [
+    [
+     -1.1405806179207576,
+     1.6968322574725092
+    ],
+    [
+     0.024530983760408347,
+     -0.38547092199424343
+    ]
+   ],
+   "complex_pair": false,
+   "group": "CRUISE",
+   "id": "CRUISE_00",
+   "kappaV": 4.138385075125415,
+   "kappaV_raw": 1.2301189417164335,
+   "label": "35k ft / M0.8 idle (Nc_fan 1012 rpm)",
+   "lam": [
+    [
+     -0.33387238505560624,
+     0.0
+    ],
+    [
+     -1.1921791548593947,
+     0.0
+    ]
+   ],
+   "mc": {
+    "20261114": {
+     "bound": 0.004138385075125415,
+     "flip_fraction": 0.0,
+     "median": 0.0012520159107531625,
+     "own_vs_numpy": 2.220446049250313e-16,
+     "p99": 0.0021759935287204556,
+     "worst": 0.002194331667041194,
+     "worst_over_bound": 0.530238638311031
+    },
+    "20261115": {
+     "bound": 0.004138385075125415,
+     "flip_fraction": 0.0,
+     "median": 0.0012542363849515625,
+     "own_vs_numpy": 2.220446049250313e-16,
+     "p99": 0.0021748584097606312,
+     "worst": 0.002194394863783755,
+     "worst_over_bound": 0.530253909181531
+    },
+    "20261116": {
+     "bound": 0.004138385075125415,
+     "flip_fraction": 0.0,
+     "median": 0.0012502693671969656,
+     "own_vs_numpy": 2.220446049250313e-16,
+     "p99": 0.0021757036521532318,
+     "worst": 0.002194399942881564,
+     "worst_over_bound": 0.5302551364954993
+    }
+   },
+   "power": 0.03434943362426067,
+   "scale_sweep": {
+    "0.0001": {
+     "bound": 0.0004138385075125415,
+     "flip_fraction": 0.0,
+     "median": 0.00012491832340499887,
+     "own_vs_numpy": 2.220446049250313e-16,
+     "p99": 0.00021749282947114478,
+     "worst": 0.00021903063059336425,
+     "worst_over_bound": 0.5292659494397738
+    },
+    "0.001": {
+     "bound": 0.004138385075125415,
+     "flip_fraction": 0.0,
+     "median": 0.0012488859104905492,
+     "own_vs_numpy": 2.220446049250313e-16,
+     "p99": 0.0021772354333405453,
+     "worst": 0.002194331667041194,
+     "worst_over_bound": 0.530238638311031
+    },
+    "0.01": {
+     "bound": 0.04138385075125415,
+     "flip_fraction": 0.0,
+     "median": 0.012523913787099272,
+     "own_vs_numpy": 2.220446049250313e-16,
+     "p99": 0.022138204434046575,
+     "worst": 0.022365688878767775,
+     "worst_over_bound": 0.5404448467882119
+    },
+    "0.1": {
+     "bound": 0.4138385075125415,
+     "flip_fraction": 0.0,
+     "median": 0.12384456837062974,
+     "own_vs_numpy": 2.220446049250313e-16,
+     "p99": 0.3363356427166495,
+     "worst": 0.3499334290207671,
+     "worst_over_bound": 0.8455796709786902
+    },
+    "1e-05": {
+     "bound": 4.138385075125415e-05,
+     "flip_fraction": 0.0,
+     "median": 1.249213104947966e-05,
+     "own_vs_numpy": 2.220446049250313e-16,
+     "p99": 2.1752234122273673e-05,
+     "worst": 2.1899056378060777e-05,
+     "worst_over_bound": 0.5291691319323908
+    }
+   },
+   "tau_fast": 0.8388001047694377,
+   "tau_slow": 2.9951563674050212
+  },
+  {
+   "A_n": [
+    [
+     -1.2126032829733595,
+     2.6539508161256777
+    ],
+    [
+     0.08279773038578617,
+     -0.8922182215473728
+    ]
+   ],
+   "complex_pair": false,
+   "group": "CRUISE",
+   "id": "CRUISE_01",
+   "kappaV": 5.376252506070208,
+   "kappaV_raw": 1.1604518114093965,
+   "label": "35k ft / M0.8 part power 1 (Nc_fan 1205 rpm)",
+   "lam": [
+    [
+     -0.5570293325170089,
+     0.0
+    ],
+    [
+     -1.5477921720037233,
+     0.0
+    ]
+   ],
+   "mc": {
+    "20261114": {
+     "bound": 0.005376252506070208,
+     "flip_fraction": 0.0,
+     "median": 0.0015049889320579712,
+     "own_vs_numpy": 4.440892098500626e-16,
+     "p99": 0.0027620671433119274,
+     "worst": 0.002787895474347435,
+     "worst_over_bound": 0.5185573912683014
+    },
+    "20261115": {
+     "bound": 0.005376252506070208,
+     "flip_fraction": 0.0,
+     "median": 0.0015124601272312743,
+     "own_vs_numpy": 4.440892098500626e-16,
+     "p99": 0.002762606244742189,
+     "worst": 0.002787846149687967,
+     "worst_over_bound": 0.5185482167253624
+    },
+    "20261116": {
+     "bound": 0.005376252506070208,
+     "flip_fraction": 0.0,
+     "median": 0.0015053504356156155,
+     "own_vs_numpy": 4.440892098500626e-16,
+     "p99": 0.0027635100448891283,
+     "worst": 0.0027879332603262252,
+     "worst_over_bound": 0.5185644195800758
+    }
+   },
+   "power": 0.08662738602615709,
+   "scale_sweep": {
+    "0.0001": {
+     "bound": 0.0005376252506070208,
+     "flip_fraction": 0.0,
+     "median": 0.00014809440330171286,
+     "own_vs_numpy": 4.440892098500626e-16,
+     "p99": 0.00027669506497264964,
+     "worst": 0.0002779883573518216,
+     "worst_over_bound": 0.5170671523295289
+    },
+    "0.001": {
+     "bound": 0.005376252506070208,
+     "flip_fraction": 0.0,
+     "median": 0.0014807664968304879,
+     "own_vs_numpy": 4.440892098500626e-16,
+     "p99": 0.002767296967130741,
+     "worst": 0.002785972761097266,
+     "worst_over_bound": 0.5181997605119338
+    },
+    "0.01": {
+     "bound": 0.05376252506070208,
+     "flip_fraction": 0.0,
+     "median": 0.01478146054886581,
+     "own_vs_numpy": 4.440892098500626e-16,
+     "p99": 0.028256831576973458,
+     "worst": 0.028506058195264306,
+     "worst_over_bound": 0.5302217141601654
+    },
+    "0.1": {
+     "bound": 0.5376252506070208,
+     "flip_fraction": 0.0325,
+     "median": 0.1480036732896508,
+     "own_vs_numpy": 4.440892098500626e-16,
+     "p99": 0.501298842017622,
+     "worst": 0.5119546459924114,
+     "worst_over_bound": 0.9522518620812074
+    },
+    "1e-05": {
+     "bound": 5.376252506070208e-05,
+     "flip_fraction": 0.0,
+     "median": 1.4808620883544066e-05,
+     "own_vs_numpy": 4.440892098500626e-16,
+     "p99": 2.7663633586834103e-05,
+     "worst": 2.7797707133014882e-05,
+     "worst_over_bound": 0.5170461599716364
+    }
+   },
+   "tau_fast": 0.6460815722471521,
+   "tau_slow": 1.7952375963423164
+  },
+  {
+   "A_n": [
+    [
+     -1.3249860956828166,
+     2.6604771209824882
+    ],
+    [
+     0.10656583709110459,
+     -1.1033161241251441
+    ]
+   ],
+   "complex_pair": false,
+   "group": "CRUISE",
+   "id": "CRUISE_02",
+   "kappaV": 4.899853795884911,
+   "kappaV_raw": 1.1448340329918754,
+   "label": "35k ft / M0.8 part power 2 (Nc_fan 1397 rpm)",
+   "lam": [
+    [
+     -0.6702757882246219,
+     0.0
+    ],
+    [
+     -1.758026431583339,
+     0.0
+    ]
+   ],
+   "mc": {
+    "20261114": {
+     "bound": 0.004899853795884911,
+     "flip_fraction": 0.0,
+     "median": 0.0014064412132103743,
+     "own_vs_numpy": 4.440892098500626e-16,
+     "p99": 0.0025348245826200856,
+     "worst": 0.0025570143031767856,
+     "worst_over_bound": 0.5218552246036946
+    },
+    "20261115": {
+     "bound": 0.004899853795884911,
+     "flip_fraction": 0.0,
+     "median": 0.001410905497955528,
+     "own_vs_numpy": 4.440892098500626e-16,
+     "p99": 0.002534639430019968,
+     "worst": 0.00255700385866664,
+     "worst_over_bound": 0.5218530930074101
+    },
+    "20261116": {
+     "bound": 0.004899853795884911,
+     "flip_fraction": 0.0,
+     "median": 0.0014067846294579245,
+     "own_vs_numpy": 4.440892098500626e-16,
+     "p99": 0.002535358952592317,
+     "worst": 0.0025566601531905597,
+     "worst_over_bound": 0.5217829469397114
+    }
+   },
+   "power": 0.152147349213239,
+   "scale_sweep": {
+    "0.0001": {
+     "bound": 0.0004899853795884911,
+     "flip_fraction": 0.0,
+     "median": 0.00013772611405143964,
+     "own_vs_numpy": 4.440892098500626e-16,
+     "p99": 0.0002536616576466977,
+     "worst": 0.00025505858997076913,
+     "worst_over_bound": 0.520543266382718
+    },
+    "0.001": {
+     "bound": 0.004899853795884911,
+     "flip_fraction": 0.0,
+     "median": 0.0013773074999884338,
+     "own_vs_numpy": 4.440892098500626e-16,
+     "p99": 0.0025378112689110745,
+     "worst": 0.0025533565943827163,
+     "worst_over_bound": 0.5211087311476773
+    },
+    "0.01": {
+     "bound": 0.04899853795884911,
+     "flip_fraction": 0.0,
+     "median": 0.013792084125462567,
+     "own_vs_numpy": 4.440892098500626e-16,
+     "p99": 0.02577016144070101,
+     "worst": 0.02601695777874702,
+     "worst_over_bound": 0.5309741649964551
+    },
+    "0.1": {
+     "bound": 0.48998537958849114,
+     "flip_fraction": 0.0,
+     "median": 0.1389394798431749,
+     "own_vs_numpy": 3.3306690738754696e-16,
+     "p99": 0.3662732180286834,
+     "worst": 0.37453013792088186,
+     "worst_over_bound": 0.7643700271943357
+    },
+    "1e-05": {
+     "bound": 4.899853795884911e-05,
+     "flip_fraction": 0.0,
+     "median": 1.3772566729519653e-05,
+     "own_vs_numpy": 4.440892098500626e-16,
+     "p99": 2.536153196683433e-05,
+     "worst": 2.5510369472403482e-05,
+     "worst_over_bound": 0.5206353196462329
+    }
+   },
+   "tau_fast": 0.568819661658537,
+   "tau_slow": 1.4919232017148163
+  },
+  {
+   "A_n": [
+    [
+     -1.5447403179333132,
+     2.9657600164382565
+    ],
+    [
+     0.15730421322558058,
+     -1.4606442594213027
+    ]
+   ],
+   "complex_pair": false,
+   "group": "CRUISE",
+   "id": "CRUISE_03",
+   "kappaV": 4.33470270456328,
+   "kappaV_raw": 1.089488835535121,
+   "label": "35k ft / M0.8 part power 3 (Nc_fan 1590 rpm)",
+   "lam": [
+    [
+     -0.8183717623404028,
+     0.0
+    ],
+    [
+     -2.187012815014213,
+     0.0
+    ]
+   ],
+   "mc": {
+    "20261114": {
+     "bound": 0.00433470270456328,
+     "flip_fraction": 0.0,
+     "median": 0.0012862492675691506,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.0022668506787627864,
+     "worst": 0.0022857772825810585,
+     "worst_over_bound": 0.5273204273443591
+    },
+    "20261115": {
+     "bound": 0.00433470270456328,
+     "flip_fraction": 0.0,
+     "median": 0.001290487721098521,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.002267057551235587,
+     "worst": 0.00228574906969925,
+     "worst_over_bound": 0.5273139187361036
+    },
+    "20261116": {
+     "bound": 0.00433470270456328,
+     "flip_fraction": 0.0,
+     "median": 0.0012907537441843586,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.002266382704996468,
+     "worst": 0.002285699706072286,
+     "worst_over_bound": 0.5273025307285911
+    }
+   },
+   "power": 0.24503874512902213,
+   "scale_sweep": {
+    "0.0001": {
+     "bound": 0.000433470270456328,
+     "flip_fraction": 0.0,
+     "median": 0.00012725969291943473,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.00022683678685823773,
+     "worst": 0.00022816349266718827,
+     "worst_over_bound": 0.5263648010438946
+    },
+    "0.001": {
+     "bound": 0.00433470270456328,
+     "flip_fraction": 0.0,
+     "median": 0.0012732115501263852,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.0022665750061736066,
+     "worst": 0.002284411727806246,
+     "worst_over_bound": 0.527005398871155
+    },
+    "0.01": {
+     "bound": 0.0433470270456328,
+     "flip_fraction": 0.0,
+     "median": 0.012724609465737169,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.02281688254639293,
+     "worst": 0.023130808591449337,
+     "worst_over_bound": 0.5336192622183477
+    },
+    "0.1": {
+     "bound": 0.433470270456328,
+     "flip_fraction": 0.0,
+     "median": 0.12740279971218044,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.2738507037123344,
+     "worst": 0.27668710476988767,
+     "worst_over_bound": 0.6383069927231926
+    },
+    "1e-05": {
+     "bound": 4.33470270456328e-05,
+     "flip_fraction": 0.0,
+     "median": 1.2725355669263028e-05,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 2.2686658572688147e-05,
+     "worst": 2.2813581127434368e-05,
+     "worst_over_bound": 0.5263009410868659
+    }
+   },
+   "tau_fast": 0.4572446915421943,
+   "tau_slow": 1.2219385443360993
+  },
+  {
+   "A_n": [
+    [
+     -1.7676164857815384,
+     3.1962578956608723
+    ],
+    [
+     0.25043541998495633,
+     -2.048406970119975
+    ]
+   ],
+   "complex_pair": false,
+   "group": "CRUISE",
+   "id": "CRUISE_04",
+   "kappaV": 3.535621207191002,
+   "kappaV_raw": 1.03213133426753,
+   "label": "35k ft / M0.8 part power 4 (Nc_fan 1782 rpm)",
+   "lam": [
+    [
+     -1.0023810016037444,
+     0.0
+    ],
+    [
+     -2.813642454297769,
+     0.0
+    ]
+   ],
+   "mc": {
+    "20261114": {
+     "bound": 0.0035356212071910023,
+     "flip_fraction": 0.0,
+     "median": 0.0011196153954262655,
+     "own_vs_numpy": 6.661338147750939e-16,
+     "p99": 0.0018947916050865408,
+     "worst": 0.0019104881893148296,
+     "worst_over_bound": 0.540354318904169
+    },
+    "20261115": {
+     "bound": 0.0035356212071910023,
+     "flip_fraction": 0.0,
+     "median": 0.0011253647830758995,
+     "own_vs_numpy": 4.440892098500626e-16,
+     "p99": 0.001894506736115733,
+     "worst": 0.0019106587673596298,
+     "worst_over_bound": 0.540402564469744
+    },
+    "20261116": {
+     "bound": 0.0035356212071910023,
+     "flip_fraction": 0.0,
+     "median": 0.0011294170200001341,
+     "own_vs_numpy": 4.440892098500626e-16,
+     "p99": 0.0018952034650513338,
+     "worst": 0.001910600675346652,
+     "worst_over_bound": 0.5403861339729307
+    }
+   },
+   "power": 0.3716243240608072,
+   "scale_sweep": {
+    "0.0001": {
+     "bound": 0.0003535621207191002,
+     "flip_fraction": 0.0,
+     "median": 0.00011151377632823145,
+     "own_vs_numpy": 6.661338147750939e-16,
+     "p99": 0.00018928765430237916,
+     "worst": 0.0001908030162396379,
+     "worst_over_bound": 0.5396591010699023
+    },
+    "0.001": {
+     "bound": 0.0035356212071910023,
+     "flip_fraction": 0.0,
+     "median": 0.0011149170320496893,
+     "own_vs_numpy": 6.661338147750939e-16,
+     "p99": 0.001893592032958873,
+     "worst": 0.0019093399321272742,
+     "worst_over_bound": 0.540029550745968
+    },
+    "0.01": {
+     "bound": 0.035356212071910025,
+     "flip_fraction": 0.0,
+     "median": 0.011138047805595575,
+     "own_vs_numpy": 5.551115123125783e-16,
+     "p99": 0.018937123892312935,
+     "worst": 0.0192269255893609,
+     "worst_over_bound": 0.5438061506774478
+    },
+    "0.1": {
+     "bound": 0.3535621207191002,
+     "flip_fraction": 0.0,
+     "median": 0.11187006967941504,
+     "own_vs_numpy": 6.661338147750939e-16,
+     "p99": 0.20697275803959034,
+     "worst": 0.20960068888221306,
+     "worst_over_bound": 0.5928256354382987
+    },
+    "1e-05": {
+     "bound": 3.5356212071910026e-05,
+     "flip_fraction": 0.0,
+     "median": 1.1151598840131172e-05,
+     "own_vs_numpy": 6.661338147750939e-16,
+     "p99": 1.8927299889166526e-05,
+     "worst": 1.907899434439031e-05,
+     "worst_over_bound": 0.5396221265328444
+    }
+   },
+   "tau_fast": 0.35541118540933475,
+   "tau_slow": 0.9976246540986561
+  },
+  {
+   "A_n": [
+    [
+     -1.8512913690008936,
+     2.9184348267501576
+    ],
+    [
+     0.29997801682837083,
+     -2.5193389438672296
+    ]
+   ],
+   "complex_pair": false,
+   "group": "CRUISE",
+   "id": "CRUISE_05",
+   "kappaV": 2.9720604725812887,
+   "kappaV_raw": 1.0954728463835508,
+   "label": "35k ft / M0.8 part power 5 (Nc_fan 1975 rpm)",
+   "lam": [
+    [
+     -1.1918172036719228,
+     0.0
+    ],
+    [
+     -3.1788131091962,
+     0.0
+    ]
+   ],
+   "mc": {
+    "20261114": {
+     "bound": 0.0029720604725812887,
+     "flip_fraction": 0.0,
+     "median": 0.0010059036973688595,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.0016417241204367628,
+     "worst": 0.0016547183289390421,
+     "worst_over_bound": 0.5567579610861313
+    },
+    "20261115": {
+     "bound": 0.0029720604725812887,
+     "flip_fraction": 0.0,
+     "median": 0.0010101789277423556,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.00164146625310116,
+     "worst": 0.0016550788523128634,
+     "worst_over_bound": 0.556879265271274
+    },
+    "20261116": {
+     "bound": 0.0029720604725812887,
+     "flip_fraction": 0.0,
+     "median": 0.001012631865875302,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.00164296393574187,
+     "worst": 0.001655069831310474,
+     "worst_over_bound": 0.5568762300024857
+    }
+   },
+   "power": 0.5386347286470764,
+   "scale_sweep": {
+    "0.0001": {
+     "bound": 0.0002972060472581289,
+     "flip_fraction": 0.0,
+     "median": 0.00010009323222670563,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.00016415697547299323,
+     "worst": 0.00016535178569010434,
+     "worst_over_bound": 0.5563540419703953
+    },
+    "0.001": {
+     "bound": 0.0029720604725812887,
+     "flip_fraction": 0.0,
+     "median": 0.0010008685997995315,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.001642303688513369,
+     "worst": 0.0016542964193642096,
+     "worst_over_bound": 0.5566160024756909
+    },
+    "0.01": {
+     "bound": 0.029720604725812887,
+     "flip_fraction": 0.0,
+     "median": 0.010002335429019737,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.016398962904692418,
+     "worst": 0.016621836578428084,
+     "worst_over_bound": 0.5592697972256169
+    },
+    "0.1": {
+     "bound": 0.2972060472581289,
+     "flip_fraction": 0.0,
+     "median": 0.10007310859960372,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 0.17312215054079988,
+     "worst": 0.17597728592614859,
+     "worst_over_bound": 0.5921053341600048
+    },
+    "1e-05": {
+     "bound": 2.972060472581289e-05,
+     "flip_fraction": 0.0,
+     "median": 1.0009386967047007e-05,
+     "own_vs_numpy": 8.881784197001252e-16,
+     "p99": 1.641638960290237e-05,
+     "worst": 1.6534401005685595e-05,
+     "worst_over_bound": 0.5563278795375642
+    }
+   },
+   "tau_fast": 0.3145828224713914,
+   "tau_slow": 0.8390548457591108
+  },
+  {
+   "A_n": [
+    [
+     -1.7979295483352145,
+     1.9714567371343146
+    ],
+    [
+     0.12951230828738547,
+     -2.1597127828813183
+    ]
+   ],
+   "complex_pair": false,
+   "group": "CRUISE",
+   "id": "CRUISE_06",
+   "kappaV": 3.7020829464027485,
+   "kappaV_raw": 1.1956266896219305,
+   "label": "35k ft / M0.8 part power 6 (Nc_fan 2167 rpm)",
+   "lam": [
+    [
+     -1.442118557160494,
+     0.0
+    ],
+    [
+     -2.5155237740560388,
+     0.0
+    ]
+   ],
+   "mc": {
+    "20261114": {
+     "bound": 0.0037020829464027485,
+     "flip_fraction": 0.0,
+     "median": 0.0011535684451193795,
+     "own_vs_numpy": 6.661338147750939e-16,
+     "p99": 0.001971213417461073,
+     "worst": 0.0019887843804133887,
+     "worst_over_bound": 0.5372068668385339
+    },
+    "20261115": {
+     "bound": 0.0037020829464027485,
+     "flip_fraction": 0.0,
+     "median": 0.0011602072836167654,
+     "own_vs_numpy": 4.440892098500626e-16,
+     "p99": 0.001970294348429682,
+     "worst": 0.001988618430687872,
+     "worst_over_bound": 0.537162040796568
+    },
+    "20261116": {
+     "bound": 0.0037020829464027485,
+     "flip_fraction": 0.0,
+     "median": 0.0011636806476763573,
+     "own_vs_numpy": 4.440892098500626e-16,
+     "p99": 0.001972213862544787,
+     "worst": 0.0019886719784565354,
+     "worst_over_bound": 0.5371765050237176
+    }
+   },
+   "power": 0.7467569064858661,
+   "scale_sweep": {
+    "0.0001": {
+     "bound": 0.00037020829464027487,
+     "flip_fraction": 0.0,
+     "median": 0.00011469888786963534,
+     "own_vs_numpy": 6.661338147750939e-16,
+     "p99": 0.00019709345770273944,
+     "worst": 0.00019855796466394793,
+     "worst_over_bound": 0.5363412099042334
+    },
+    "0.001": {
+     "bound": 0.0037020829464027485,
+     "flip_fraction": 0.0,
+     "median": 0.0011474080533193654,
+     "own_vs_numpy": 6.661338147750939e-16,
+     "p99": 0.0019728743605779008,
+     "worst": 0.0019880231336353305,
+     "worst_over_bound": 0.5370012402253329
+    },
+    "0.01": {
+     "bound": 0.03702082946402749,
+     "flip_fraction": 0.0,
+     "median": 0.011475738857171791,
+     "own_vs_numpy": 6.661338147750939e-16,
+     "p99": 0.019871212309425748,
+     "worst": 0.02013291098216108,
+     "worst_over_bound": 0.5438265774602346
+    },
+    "0.1": {
+     "bound": 0.3702082946402749,
+     "flip_fraction": 0.0,
+     "median": 0.11543273819974997,
+     "own_vs_numpy": 6.661338147750939e-16,
+     "p99": 0.2414734406620789,
+     "worst": 0.2453577746953517,
+     "worst_over_bound": 0.662756016673699
+    },
+    "1e-05": {
+     "bound": 3.702082946402749e-05,
+     "flip_fraction": 0.0,
+     "median": 1.1469849794387699e-05,
+     "own_vs_numpy": 4.440892098500626e-16,
+     "p99": 1.970791944397643e-05,
+     "worst": 1.9853360970323308e-05,
+     "worst_over_bound": 0.5362754227215379
+    }
+   },
+   "tau_fast": 0.3975315241754192,
+   "tau_slow": 0.69342426462425
+  },
+  {
+   "A_n": [
+    [
+     -1.6965524716371219,
+     0.5832577527509581
+    ],
+    [
+     -0.19953992687829336,
+     -1.0967985506148903
+    ]
+   ],
+   "complex_pair": true,
+   "group": "CRUISE",
+   "id": "CRUISE_07",
+   "kappaV": 4.5949628188687655,
+   "kappaV_raw": 4.73027526035682,
+   "label": "35k ft / M0.8 max cruise (Nc_fan 2360 rpm)",
+   "lam": [
+    [
+     -1.396675511126006,
+     0.16265613388292063
+    ],
+    [
+     -1.396675511126006,
+     -0.16265613388292063
+    ]
+   ],
+   "mc": {
+    "20261114": {
+     "bound": 0.0045949628188687655,
+     "flip_fraction": 0.0,
+     "median": 0.001074842708713648,
+     "own_vs_numpy": 5.186823193170653e-16,
+     "p99": 0.002276602189517486,
+     "worst": 0.0023997006432059376,
+     "worst_over_bound": 0.5222459327313382
+    },
+    "20261115": {
+     "bound": 0.0045949628188687655,
+     "flip_fraction": 0.0,
+     "median": 0.001090419261011095,
+     "own_vs_numpy": 4.531965080989409e-16,
+     "p99": 0.0022835187790826985,
+     "worst": 0.0023853790122609435,
+     "worst_over_bound": 0.5191291216689758
+    },
+    "20261116": {
+     "bound": 0.0045949628188687655,
+     "flip_fraction": 0.0,
+     "median": 0.0010743430161932524,
+     "own_vs_numpy": 6.379445582904708e-16,
+     "p99": 0.002281330180566598,
+     "worst": 0.0024028721306666606,
+     "worst_over_bound": 0.5229361423338402
+    }
+   },
+   "power": 1.0,
+   "scale_sweep": {
+    "0.0001": {
+     "bound": 0.00045949628188687657,
+     "flip_fraction": 0.0,
+     "median": 0.00010658499070503565,
+     "own_vs_numpy": 6.406957213031528e-16,
+     "p99": 0.00022826043288294736,
+     "worst": 0.0002345133358944151,
+     "worst_over_bound": 0.5103704755377105
+    },
+    "0.001": {
+     "bound": 0.0045949628188687655,
+     "flip_fraction": 0.0,
+     "median": 0.0010664073601924797,
+     "own_vs_numpy": 5.186823193170653e-16,
+     "p99": 0.0022808407892067053,
+     "worst": 0.0023592318521424844,
+     "worst_over_bound": 0.5134387252176513
+    },
+    "0.01": {
+     "bound": 0.045949628188687655,
+     "flip_fraction": 0.0,
+     "median": 0.010724379989761355,
+     "own_vs_numpy": 6.192962809237201e-16,
+     "p99": 0.024001915160583982,
+     "worst": 0.025248778688303386,
+     "worst_over_bound": 0.5494882044446964
+    },
+    "0.1": {
+     "bound": 0.4594962818868766,
+     "flip_fraction": 0.305,
+     "median": 0.1100095395997229,
+     "own_vs_numpy": 5.551115123125783e-16,
+     "p99": 0.28293458698598406,
+     "worst": 0.2848226190334934,
+     "worst_over_bound": 0.6198583759239512
+    },
+    "1e-05": {
+     "bound": 4.5949628188687656e-05,
+     "flip_fraction": 0.0,
+     "median": 1.065806103537061e-05,
+     "own_vs_numpy": 4.697932716674416e-16,
+     "p99": 2.2811813875135962e-05,
+     "worst": 2.3437436934360057e-05,
+     "worst_over_bound": 0.5100680431649308
+    }
+   },
+   "tau_fast": 0.7159859194450939,
+   "tau_slow": 0.7159859194450939
+  }
+ ],
+ "seed_spread": {
+  "CRUISE_00": {
+   "rel_spread": 3.111401883724029e-05,
+   "worst_max": 0.002194399942881564,
+   "worst_min": 0.002194331667041194
+  },
+  "CRUISE_01": {
+   "rel_spread": 3.1246063290131035e-05,
+   "worst_max": 0.0027879332603262252,
+   "worst_min": 0.002787846149687967
+  },
+  "CRUISE_02": {
+   "rel_spread": 0.00013850795393090864,
+   "worst_max": 0.0025570143031767856,
+   "worst_min": 0.0025566601531905597
+  },
+  "CRUISE_03": {
+   "rel_spread": 3.3939310784958344e-05,
+   "worst_max": 0.0022857772825810585,
+   "worst_min": 0.002285699706072286
+  },
+  "CRUISE_04": {
+   "rel_spread": 8.928064654170896e-05,
+   "worst_max": 0.0019106587673596298,
+   "worst_min": 0.0019104881893148296
+  },
+  "CRUISE_05": {
+   "rel_spread": 0.00021784473153606693,
+   "worst_max": 0.0016550788523128634,
+   "worst_min": 0.0016547183289390421
+  },
+  "CRUISE_06": {
+   "rel_spread": 8.344668716221417e-05,
+   "worst_max": 0.0019887843804133887,
+   "worst_min": 0.001988618430687872
+  },
+  "CRUISE_07": {
+   "rel_spread": 0.007301016587004704,
+   "worst_max": 0.0024028721306666606,
+   "worst_min": 0.0023853790122609435
+  },
+  "SLS_00": {
+   "rel_spread": 0.0001778489510227978,
+   "worst_max": 0.0033755798820793714,
+   "worst_min": 0.003374979574659598
+  },
+  "SLS_01": {
+   "rel_spread": 9.388703134238319e-05,
+   "worst_max": 0.0035131049727250563,
+   "worst_min": 0.0035127751509782534
+  },
+  "SLS_02": {
+   "rel_spread": 0.00040597268169834805,
+   "worst_max": 0.003427926219992994,
+   "worst_min": 0.003426534842358553
+  },
+  "SLS_03": {
+   "rel_spread": 7.84836915782202e-05,
+   "worst_max": 0.0032175395675855256,
+   "worst_min": 0.003217287053149498
+  },
+  "SLS_04": {
+   "rel_spread": 0.00034699679351814965,
+   "worst_max": 0.002831749921627491,
+   "worst_min": 0.0028307674391137017
+  },
+  "SLS_05": {
+   "rel_spread": 1.952599992263334e-05,
+   "worst_max": 0.0024065763223850567,
+   "worst_min": 0.002406529331919982
+  },
+  "SLS_06": {
+   "rel_spread": 0.00015212023265452585,
+   "worst_max": 0.002184584480457552,
+   "worst_min": 0.0021842521830137684
+  },
+  "SLS_07": {
+   "rel_spread": 3.111045125409092e-05,
+   "worst_max": 0.0020984817197531314,
+   "worst_min": 0.0020984164362554125
+  },
+  "SLS_08": {
+   "rel_spread": 6.480406387718715e-05,
+   "worst_max": 0.0022077177464385755,
+   "worst_min": 0.0022075746816812014
+  },
+  "SLS_09": {
+   "rel_spread": 0.00011529364865188804,
+   "worst_max": 0.0021161934948823458,
+   "worst_min": 0.002115949527742522
+  }
+ },
+ "spearman_kappa_vs_tau_slow": 0.13106295149638802,
+ "verdicts": {
+  "H2_idle_most_fragile": {
+   "idle_branch_sensitivity": {
+    "SLS_00": {
+     "H2_same_point_if_used": false,
+     "bound": 0.01582835783788573,
+     "kappaV": 15.828357837885731,
+     "tau_slow": 2.2070998899753125,
+     "worst": 0.007971593112872988,
+     "would_be_most_fragile_overall": true,
+     "would_be_slowest_overall": false
+    }
+   },
+   "per_seed": {
+    "20261114": {
+     "fragility_rank_of_slowest": 12,
+     "most_fragile_point": "SLS_01",
+     "of_points": 18,
+     "same": false,
+     "slowest_point": "CRUISE_00",
+     "worst_shift_max": 0.0035130114171337823,
+     "worst_shift_slowest": 0.002194331667041194
+    },
+    "20261115": {
+     "fragility_rank_of_slowest": 12,
+     "most_fragile_point": "SLS_01",
+     "of_points": 18,
+     "same": false,
+     "slowest_point": "CRUISE_00",
+     "worst_shift_max": 0.0035127751509782534,
+     "worst_shift_slowest": 0.002194394863783755
+    },
+    "20261116": {
+     "fragility_rank_of_slowest": 12,
+     "most_fragile_point": "SLS_01",
+     "of_points": 18,
+     "same": false,
+     "slowest_point": "CRUISE_00",
+     "worst_shift_max": 0.0035131049727250563,
+     "worst_shift_slowest": 0.002194399942881564
+    }
+   },
+   "rule": "over all SLS and cruise operating points (normalized A_n, ||E||_2 = 1e-3): supported if the point with the largest tau_slow is also the point with the largest worst-case eigenvalue shift for every Monte Carlo seed; not supported if it is not for any seed; otherwise mixed",
+   "verdict": "not supported",
+   "within_group": {
+    "CRUISE": {
+     "most_fragile": "CRUISE_01",
+     "slowest": "CRUISE_00"
+    },
+    "SLS": {
+     "most_fragile": "SLS_01",
+     "slowest": "SLS_00"
+    }
+   }
+  }
+ }
+}
